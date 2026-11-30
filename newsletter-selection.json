@@ -1,27 +1,54 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/blog/dont-chase-after-your-customers",
-    "https://www.mediajobsreport.com/events/edison-research-at-ssrs-to-present-top-ten-findings-of-2026",
-    "https://www.mediajobsreport.com/events/national-radio-science-meeting",
-    "https://www.mediajobsreport.com/events/nrb-2027-convention"
+    "https://www.mediajobsreport.com/articles/nielsen-completes-doubleverify-acquisition-expands-media-measurement",
+    "https://www.mediajobsreport.com/articles/usa-today-co-partners-with-apple-to-bring-national-and-local-news-to-siri-ai",
+    "https://www.mediajobsreport.com/articles/scripps-pays-down-150m-in-debt-earns-s-p-rating-upgrade",
+    "https://www.mediajobsreport.com/articles/iab-canada-names-jeff-lancaster-interim-president-announces-board-leadership-changes",
+    "https://www.mediajobsreport.com/articles/beasley-media-group-names-aj-punjabi-charlotte-market-manager",
+    "https://www.mediajobsreport.com/articles/jonas-brothers-to-host-holiday-movie-screening-and-live-podcast-event-december-1",
+    "https://www.mediajobsreport.com/articles/joe-pags-show-signs-multiyear-extension-with-compass-media-networks"
   ],
-  "custom": [],
+  "custom": [
+    {
+      "id": "mjr-custom-1796071108044",
+      "title": "MJR Morning Brief Featured Jobs",
+      "message": "Looking for your next opportunity in media? Today's featured jobs include a Commercial Production Director at 97.1 The Fan in Columbus, Ohio; a Master Control Operator with Kroenke Sports and Entertainment's Altitude Sports in Centennial, Colorado; and a one-year, grant-funded Investigative News Reporter Fellowship with The Columbus Dispatch, focusing on AI-assisted journalism and data-driven reporting. Explore these openings and thousands more at www.MediaJobsReport.com.",
+      "url": "https://www.mediajobsreport.com/",
+      "buttonText": "Search Jobs Now"
+    }
+  ],
   "order": [
     {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/blog/dont-chase-after-your-customers"
+      "kind": "custom",
+      "id": "mjr-custom-1796071108044"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/events/edison-research-at-ssrs-to-present-top-ten-findings-of-2026"
+      "link": "https://www.mediajobsreport.com/articles/nielsen-completes-doubleverify-acquisition-expands-media-measurement"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/events/national-radio-science-meeting"
+      "link": "https://www.mediajobsreport.com/articles/usa-today-co-partners-with-apple-to-bring-national-and-local-news-to-siri-ai"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/events/nrb-2027-convention"
+      "link": "https://www.mediajobsreport.com/articles/scripps-pays-down-150m-in-debt-earns-s-p-rating-upgrade"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/iab-canada-names-jeff-lancaster-interim-president-announces-board-leadership-changes"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/beasley-media-group-names-aj-punjabi-charlotte-market-manager"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/jonas-brothers-to-host-holiday-movie-screening-and-live-podcast-event-december-1"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/joe-pags-show-signs-multiyear-extension-with-compass-media-networks"
     }
   ]
 }
