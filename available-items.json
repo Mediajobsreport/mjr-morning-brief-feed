@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "IAB Canada Names Jeff Lancaster Interim President, Announces Board Leadership Changes",
+      "link": "https://www.mediajobsreport.com/articles/iab-canada-names-jeff-lancaster-interim-president-announces-board-leadership-changes",
+      "type": "News",
+      "category": "Digital",
+      "pubDate": "Mon, 30 Nov 2026 14:52:35 -0500",
+      "selected": false
+    },
+    {
+      "title": "Beasley Media Group Names AJ Punjabi Charlotte Market Manager",
+      "link": "https://www.mediajobsreport.com/articles/beasley-media-group-names-aj-punjabi-charlotte-market-manager",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Mon, 30 Nov 2026 14:40:54 -0500",
+      "selected": false
+    },
+    {
+      "title": "Scripps Pays Down $150M in Debt, Earns S&P Rating Upgrade",
+      "link": "https://www.mediajobsreport.com/articles/scripps-pays-down-150m-in-debt-earns-s-p-rating-upgrade",
+      "type": "News",
+      "category": "Financial",
+      "pubDate": "Mon, 30 Nov 2026 11:13:50 -0500",
+      "selected": false
+    },
+    {
+      "title": "Nielsen Completes DoubleVerify Acquisition, Expands Media Measurement",
+      "link": "https://www.mediajobsreport.com/articles/nielsen-completes-doubleverify-acquisition-expands-media-measurement",
+      "type": "News",
+      "category": "Research",
+      "pubDate": "Mon, 30 Nov 2026 11:08:17 -0500",
+      "selected": false
+    },
+    {
+      "title": "USA TODAY Co. Partners With Apple to Bring National and Local News to Siri AI",
+      "link": "https://www.mediajobsreport.com/articles/usa-today-co-partners-with-apple-to-bring-national-and-local-news-to-siri-ai",
+      "type": "News",
+      "category": "Journalism",
+      "pubDate": "Mon, 30 Nov 2026 10:50:58 -0500",
+      "selected": false
+    },
+    {
+      "title": "Jonas Brothers to Host Holiday Movie Screening and Live Podcast Event December 1",
+      "link": "https://www.mediajobsreport.com/articles/jonas-brothers-to-host-holiday-movie-screening-and-live-podcast-event-december-1",
+      "type": "News",
+      "category": "Podcasting",
+      "pubDate": "Mon, 30 Nov 2026 09:30:51 -0500",
+      "selected": false
+    },
+    {
       "title": "Joe Pags Show Signs Multiyear Extension with Compass Media Networks",
       "link": "https://www.mediajobsreport.com/articles/joe-pags-show-signs-multiyear-extension-with-compass-media-networks",
       "type": "News",
@@ -25,60 +73,12 @@
       "selected": false
     },
     {
-      "title": "Georgia Brown Named CEO of Independent Studio",
-      "link": "https://www.mediajobsreport.com/articles/georgia-brown-named-ceo-of-independent-studio",
-      "type": "News",
-      "category": "Digital",
-      "pubDate": "Mon, 30 Nov 2026 08:51:05 -0500",
-      "selected": false
-    },
-    {
-      "title": "Mariah Carey Brings Christmas Concert to TikTok LIVE November 30",
-      "link": "https://www.mediajobsreport.com/articles/mariah-carey-brings-christmas-concert-to-tiktok-live-november-30",
-      "type": "News",
-      "category": "Digital",
-      "pubDate": "Mon, 30 Nov 2026 08:39:44 -0500",
-      "selected": false
-    },
-    {
       "title": "Don’t Chase After Your Customers",
       "link": "https://www.mediajobsreport.com/blog/dont-chase-after-your-customers",
       "type": "Blog",
       "category": "Sales",
       "pubDate": "Sun, 29 Nov 2026 06:58:00 -0500",
       "selected": true
-    },
-    {
-      "title": "Happy Thanksgiving From Media Jobs Report: A Time for Gratitude",
-      "link": "https://www.mediajobsreport.com/articles/happy-thanksgiving-from-media-jobs-report-a-time-for-gratitude",
-      "type": "News",
-      "category": "Management",
-      "pubDate": "Wed, 25 Nov 2026 15:34:57 -0500",
-      "selected": false
-    },
-    {
-      "title": "TelevisaUnivision Renews Chicago Bears Radio Deal Through 2027",
-      "link": "https://www.mediajobsreport.com/articles/televisaunivision-renews-chicago-bears-radio-deal-through-2027",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Wed, 25 Nov 2026 15:05:11 -0500",
-      "selected": false
-    },
-    {
-      "title": "La Grande 107.5 Raises $22,500 for Dallas Student Mentorship Program",
-      "link": "https://www.mediajobsreport.com/articles/la-grande-107-5-raises-22-500-for-dallas-student-mentorship-program",
-      "type": "News",
-      "category": "Community Service",
-      "pubDate": "Wed, 25 Nov 2026 14:38:10 -0500",
-      "selected": false
-    },
-    {
-      "title": "Snoop Dogg Brings Star-Studded Christmas Special to NBC and Peacock",
-      "link": "https://www.mediajobsreport.com/articles/snoop-dogg-brings-star-studded-christmas-special-to-nbc-and-peacock",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Wed, 25 Nov 2026 14:30:50 -0500",
-      "selected": false
     },
     {
       "title": "You Can Be Wrong, but You Can't Be Boring: Why Listeners Still Come Back to a Human Voice",
