@@ -1,47 +1,27 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/happy-thanksgiving-from-media-jobs-report-a-time-for-gratitude",
-    "https://www.mediajobsreport.com/articles/miley-cyrus-to-accept-dolly-parton-legacy-award-at-20th-annual-cnn-heroes-tribute",
-    "https://www.mediajobsreport.com/articles/wmmrs-preston-steve-raise-1-13-million-to-fight-hunger",
-    "https://www.mediajobsreport.com/articles/snoop-dogg-brings-star-studded-christmas-special-to-nbc-and-peacock",
-    "https://www.mediajobsreport.com/articles/televisaunivision-renews-chicago-bears-radio-deal-through-2027",
-    "https://www.mediajobsreport.com/articles/red-apple-audio-networks-syndicates-michael-cohens-radio-show",
-    "https://www.mediajobsreport.com/articles/la-grande-107-5-raises-22-500-for-dallas-student-mentorship-program",
-    "https://www.mediajobsreport.com/blog/you-can-be-wrong-but-you-cant-be-boring-why-listeners-still-come-back-to-a-human-voice"
+    "https://www.mediajobsreport.com/blog/dont-chase-after-your-customers",
+    "https://www.mediajobsreport.com/events/edison-research-at-ssrs-to-present-top-ten-findings-of-2026",
+    "https://www.mediajobsreport.com/events/national-radio-science-meeting",
+    "https://www.mediajobsreport.com/events/nrb-2027-convention"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/happy-thanksgiving-from-media-jobs-report-a-time-for-gratitude"
+      "link": "https://www.mediajobsreport.com/blog/dont-chase-after-your-customers"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/miley-cyrus-to-accept-dolly-parton-legacy-award-at-20th-annual-cnn-heroes-tribute"
+      "link": "https://www.mediajobsreport.com/events/edison-research-at-ssrs-to-present-top-ten-findings-of-2026"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/wmmrs-preston-steve-raise-1-13-million-to-fight-hunger"
+      "link": "https://www.mediajobsreport.com/events/national-radio-science-meeting"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/snoop-dogg-brings-star-studded-christmas-special-to-nbc-and-peacock"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/televisaunivision-renews-chicago-bears-radio-deal-through-2027"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/red-apple-audio-networks-syndicates-michael-cohens-radio-show"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/la-grande-107-5-raises-22-500-for-dallas-student-mentorship-program"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/blog/you-can-be-wrong-but-you-cant-be-boring-why-listeners-still-come-back-to-a-human-voice"
+      "link": "https://www.mediajobsreport.com/events/nrb-2027-convention"
     }
   ]
 }
