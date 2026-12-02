@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "title": "iHeartMedia Expands Mario Lopez Partnership with New Morning Show and Podcast",
+      "link": "https://www.mediajobsreport.com/articles/iheartmedia-expands-mario-lopez-partnership-with-new-morning-show-and-podcast",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Wed, 02 Dec 2026 16:26:04 -0500",
+      "selected": false
+    },
+    {
+      "title": "Nielsen Expands Ad Intel AI Across 95+ Global Markets",
+      "link": "https://www.mediajobsreport.com/articles/nielsen-expands-ad-intel-ai-across-95-global-markets",
+      "type": "News",
+      "category": "Research",
+      "pubDate": "Wed, 02 Dec 2026 16:14:25 -0500",
+      "selected": false
+    },
+    {
+      "title": "The New York Times Names Alex Corrigan CTO",
+      "link": "https://www.mediajobsreport.com/articles/the-new-york-times-names-alex-corrigan-cto",
+      "type": "News",
+      "category": "Journalism",
+      "pubDate": "Wed, 02 Dec 2026 16:04:08 -0500",
+      "selected": false
+    },
+    {
+      "title": "Warner Chappell Names Kenny McGoff International A&R EVP",
+      "link": "https://www.mediajobsreport.com/articles/warner-chappell-names-kenny-mcgoff-international-a-r-evp",
+      "type": "News",
+      "category": "Music Industry",
+      "pubDate": "Wed, 02 Dec 2026 15:42:24 -0500",
+      "selected": false
+    },
+    {
+      "title": "IRE and University of Florida Launch $5,000 Journalism Awards",
+      "link": "https://www.mediajobsreport.com/articles/ire-and-university-of-florida-launch-5-000-journalism-awards",
+      "type": "News",
+      "category": "Journalism",
+      "pubDate": "Wed, 02 Dec 2026 15:38:11 -0500",
+      "selected": false
+    },
+    {
+      "title": "KRLD Raises $72,000 for Make-A-Wish North Texas Radiothon",
+      "link": "https://www.mediajobsreport.com/articles/krld-raises-72-000-for-make-a-wish-north-texas-radiothon",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Wed, 02 Dec 2026 15:28:46 -0500",
+      "selected": false
+    },
+    {
+      "title": "Nexstar Announces Coast-to-Coast Countdown 2027 New Year's Eve Special",
+      "link": "https://www.mediajobsreport.com/articles/nexstar-announces-coast-to-coast-countdown-2027-new-years-eve-special",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Wed, 02 Dec 2026 15:18:59 -0500",
+      "selected": false
+    },
+    {
+      "title": "On the Job or Out of One, You Still Get to Decide",
+      "link": "https://www.mediajobsreport.com/blog/on-the-job-or-out-of-one-you-still-get-to-decide",
+      "type": "Blog",
+      "category": "",
+      "pubDate": "Wed, 02 Dec 2026 12:00:00 -0500",
+      "selected": false
+    },
+    {
       "title": "Audacy Names Don Parker Brand Manager of Alice 97.3",
       "link": "https://www.mediajobsreport.com/articles/audacy-names-don-parker-brand-manager-of-alice-97-3",
       "type": "News",
@@ -17,68 +81,12 @@
       "selected": true
     },
     {
-      "title": "NAB Show 2027 Registration Opens With New Features",
-      "link": "https://www.mediajobsreport.com/articles/nab-show-2027-registration-opens-with-new-features",
-      "type": "News",
-      "category": "General Broadcast",
-      "pubDate": "Tue, 01 Dec 2026 19:57:43 -0500",
-      "selected": true
-    },
-    {
-      "title": "Open Campus Names Gina Smith Associate Editor of Community College Initiative",
-      "link": "https://www.mediajobsreport.com/articles/open-campus-names-gina-smith-associate-editor-of-community-college-initiative",
-      "type": "News",
-      "category": "Education",
-      "pubDate": "Tue, 01 Dec 2026 19:50:36 -0500",
-      "selected": true
-    },
-    {
-      "title": "Macy’s Thanksgiving Day Parade Draws 34.7 Million Viewers",
-      "link": "https://www.mediajobsreport.com/articles/macys-thanksgiving-day-parade-draws-34-7-million-viewers",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Tue, 01 Dec 2026 19:46:22 -0500",
-      "selected": true
-    },
-    {
       "title": "Why Radio Stations Must Think Like Brands to Win Listeners",
       "link": "https://www.mediajobsreport.com/blog/why-radio-stations-must-think-like-brands-to-win-listeners",
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 01 Dec 2026 19:00:00 -0500",
       "selected": true
-    },
-    {
-      "title": "IAB Canada Names Jeff Lancaster Interim President, Announces Board Leadership Changes",
-      "link": "https://www.mediajobsreport.com/articles/iab-canada-names-jeff-lancaster-interim-president-announces-board-leadership-changes",
-      "type": "News",
-      "category": "Digital",
-      "pubDate": "Mon, 30 Nov 2026 14:52:35 -0500",
-      "selected": false
-    },
-    {
-      "title": "Beasley Media Group Names AJ Punjabi Charlotte Market Manager",
-      "link": "https://www.mediajobsreport.com/articles/beasley-media-group-names-aj-punjabi-charlotte-market-manager",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Mon, 30 Nov 2026 14:40:54 -0500",
-      "selected": false
-    },
-    {
-      "title": "Scripps Pays Down $150M in Debt, Earns S&P Rating Upgrade",
-      "link": "https://www.mediajobsreport.com/articles/scripps-pays-down-150m-in-debt-earns-s-p-rating-upgrade",
-      "type": "News",
-      "category": "Financial",
-      "pubDate": "Mon, 30 Nov 2026 11:13:50 -0500",
-      "selected": false
-    },
-    {
-      "title": "Nielsen Completes DoubleVerify Acquisition, Expands Media Measurement",
-      "link": "https://www.mediajobsreport.com/articles/nielsen-completes-doubleverify-acquisition-expands-media-measurement",
-      "type": "News",
-      "category": "Research",
-      "pubDate": "Mon, 30 Nov 2026 11:08:17 -0500",
-      "selected": false
     },
     {
       "title": "Don’t Chase After Your Customers",
@@ -166,14 +174,6 @@
       "type": "Blog",
       "category": "",
       "pubDate": "Wed, 11 Nov 2026 12:00:00 -0500",
-      "selected": false
-    },
-    {
-      "title": "Top 10 Radio Industry Resolutions for 2027",
-      "link": "https://www.mediajobsreport.com/blog/top-10-radio-industry-resolutions-for-2027",
-      "type": "Blog",
-      "category": "Management",
-      "pubDate": "Tue, 10 Nov 2026 15:45:00 -0500",
       "selected": false
     },
     {
