@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Tue, 01 Dec 2026 20:13:10 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "iHeartRadio Names Deyton Deller National Social and Digital Host",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Tue, 01 Dec 2026 20:07:41 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NAB Show 2027 Registration Opens With New Features",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "General Broadcast",
       "pubDate": "Tue, 01 Dec 2026 19:57:43 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Open Campus Names Gina Smith Associate Editor of Community College Initiative",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Education",
       "pubDate": "Tue, 01 Dec 2026 19:50:36 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Macy’s Thanksgiving Day Parade Draws 34.7 Million Viewers",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Tue, 01 Dec 2026 19:46:22 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Why Radio Stations Must Think Like Brands to Win Listeners",
@@ -46,7 +46,7 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 01 Dec 2026 19:00:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "IAB Canada Names Jeff Lancaster Interim President, Announces Board Leadership Changes",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Mon, 30 Nov 2026 14:52:35 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Beasley Media Group Names AJ Punjabi Charlotte Market Manager",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Mon, 30 Nov 2026 14:40:54 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Scripps Pays Down $150M in Debt, Earns S&P Rating Upgrade",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Financial",
       "pubDate": "Mon, 30 Nov 2026 11:13:50 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Nielsen Completes DoubleVerify Acquisition, Expands Media Measurement",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Mon, 30 Nov 2026 11:08:17 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Don’t Chase After Your Customers",
