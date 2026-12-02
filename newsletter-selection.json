@@ -1,37 +1,47 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/macys-thanksgiving-day-parade-draws-34-7-million-viewers",
-    "https://www.mediajobsreport.com/articles/audacy-names-don-parker-brand-manager-of-alice-97-3",
-    "https://www.mediajobsreport.com/articles/nab-show-2027-registration-opens-with-new-features",
-    "https://www.mediajobsreport.com/articles/iheartradio-names-deyton-deller-national-social-and-digital-host",
-    "https://www.mediajobsreport.com/articles/open-campus-names-gina-smith-associate-editor-of-community-college-initiative",
-    "https://www.mediajobsreport.com/blog/why-radio-stations-must-think-like-brands-to-win-listeners"
+    "https://www.mediajobsreport.com/articles/nielsen-expands-ad-intel-ai-across-95-global-markets",
+    "https://www.mediajobsreport.com/articles/iheartmedia-expands-mario-lopez-partnership-with-new-morning-show-and-podcast",
+    "https://www.mediajobsreport.com/articles/ire-and-university-of-florida-launch-5-000-journalism-awards",
+    "https://www.mediajobsreport.com/articles/warner-chappell-names-kenny-mcgoff-international-a-r-evp",
+    "https://www.mediajobsreport.com/articles/the-new-york-times-names-alex-corrigan-cto",
+    "https://www.mediajobsreport.com/articles/krld-raises-72-000-for-make-a-wish-north-texas-radiothon",
+    "https://www.mediajobsreport.com/articles/nexstar-announces-coast-to-coast-countdown-2027-new-years-eve-special",
+    "https://www.mediajobsreport.com/blog/on-the-job-or-out-of-one-you-still-get-to-decide"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/macys-thanksgiving-day-parade-draws-34-7-million-viewers"
+      "link": "https://www.mediajobsreport.com/articles/nielsen-expands-ad-intel-ai-across-95-global-markets"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/audacy-names-don-parker-brand-manager-of-alice-97-3"
+      "link": "https://www.mediajobsreport.com/articles/iheartmedia-expands-mario-lopez-partnership-with-new-morning-show-and-podcast"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nab-show-2027-registration-opens-with-new-features"
+      "link": "https://www.mediajobsreport.com/articles/ire-and-university-of-florida-launch-5-000-journalism-awards"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/iheartradio-names-deyton-deller-national-social-and-digital-host"
+      "link": "https://www.mediajobsreport.com/articles/warner-chappell-names-kenny-mcgoff-international-a-r-evp"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/open-campus-names-gina-smith-associate-editor-of-community-college-initiative"
+      "link": "https://www.mediajobsreport.com/articles/the-new-york-times-names-alex-corrigan-cto"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/blog/why-radio-stations-must-think-like-brands-to-win-listeners"
+      "link": "https://www.mediajobsreport.com/articles/krld-raises-72-000-for-make-a-wish-north-texas-radiothon"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/nexstar-announces-coast-to-coast-countdown-2027-new-years-eve-special"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/blog/on-the-job-or-out-of-one-you-still-get-to-decide"
     }
   ]
 }

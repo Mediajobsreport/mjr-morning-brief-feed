@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Wed, 02 Dec 2026 16:26:04 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Nielsen Expands Ad Intel AI Across 95+ Global Markets",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Wed, 02 Dec 2026 16:14:25 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "The New York Times Names Alex Corrigan CTO",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Wed, 02 Dec 2026 16:04:08 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Warner Chappell Names Kenny McGoff International A&R EVP",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Music Industry",
       "pubDate": "Wed, 02 Dec 2026 15:42:24 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "IRE and University of Florida Launch $5,000 Journalism Awards",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Wed, 02 Dec 2026 15:38:11 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "KRLD Raises $72,000 for Make-A-Wish North Texas Radiothon",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Wed, 02 Dec 2026 15:28:46 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Nexstar Announces Coast-to-Coast Countdown 2027 New Year's Eve Special",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Wed, 02 Dec 2026 15:18:59 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "On the Job or Out of One, You Still Get to Decide",
@@ -62,7 +62,7 @@
       "type": "Blog",
       "category": "",
       "pubDate": "Wed, 02 Dec 2026 12:00:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Audacy Names Don Parker Brand Manager of Alice 97.3",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Tue, 01 Dec 2026 20:13:10 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "iHeartRadio Names Deyton Deller National Social and Digital Host",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Tue, 01 Dec 2026 20:07:41 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Why Radio Stations Must Think Like Brands to Win Listeners",
@@ -86,7 +86,7 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 01 Dec 2026 19:00:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Don’t Chase After Your Customers",
