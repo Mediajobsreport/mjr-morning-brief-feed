@@ -33,7 +33,8 @@ def main():
                 "title":str(x.get("title") or "From Media Jobs Report")[:160],
                 "message":body[:5000],
                 "url":str(x.get("url") or "")[:1000],
-                "buttonText":str(x.get("buttonText") or "")[:60]
+                "buttonText":str(x.get("buttonText") or "")[:60],
+                "graphicUrl":str(x.get("graphicUrl") or "")[:2000]
             })
             order.append({"kind":"custom","id":cid})
         else:
