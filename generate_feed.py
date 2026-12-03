@@ -994,16 +994,31 @@ def apply_editorial_order(channel, story_count):
         raw_url = str(record.get("url") or "").strip()
         link = raw_url if raw_url.startswith(("https://", "http://")) else SITE_URL
         button_text = clean_text(str(record.get("buttonText") or ""))[:60]
+        graphic_url = str(record.get("graphicUrl") or "").strip()
+        if not graphic_url.startswith(("https://", "http://")):
+            graphic_url = ""
 
         safe_title = html.escape(title)
         safe_message = html.escape(message).replace("\n", "<br>")
         safe_link = html.escape(link, quote=True)
         safe_button = html.escape(button_text)
+        safe_graphic_url = html.escape(graphic_url, quote=True)
+        graphic_click_url = safe_link if raw_url.startswith(("https://", "http://")) else safe_graphic_url
 
-        parts = [
+        parts = []
+        if safe_graphic_url:
+            parts.append(
+                f'<p style="text-align:center;margin:0 0 14px 0;padding:0;">'
+                f'<a href="{graphic_click_url}" target="_blank" style="text-decoration:none;">'
+                f'<img src="{safe_graphic_url}" alt="{safe_title}" width="{EMAIL_DISPLAY_WIDTH}" '
+                f'style="display:block;width:100%;max-width:{EMAIL_DISPLAY_WIDTH}px;height:auto;'
+                f'margin:0 auto;padding:0;border:0;outline:none;text-decoration:none;'
+                f'-ms-interpolation-mode:bicubic;" /></a></p>'
+            )
+        parts.extend([
             f'<h2 style="margin:0 0 10px 0;">{safe_title}</h2>',
             f'<p style="margin:0 0 16px 0;">{safe_message}</p>',
-        ]
+        ])
         if raw_url.startswith(("https://", "http://")):
             label = safe_button or "Learn More"
             parts.append(
