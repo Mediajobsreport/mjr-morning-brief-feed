@@ -1,47 +1,47 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/nielsen-expands-ad-intel-ai-across-95-global-markets",
-    "https://www.mediajobsreport.com/articles/iheartmedia-expands-mario-lopez-partnership-with-new-morning-show-and-podcast",
-    "https://www.mediajobsreport.com/articles/ire-and-university-of-florida-launch-5-000-journalism-awards",
-    "https://www.mediajobsreport.com/articles/warner-chappell-names-kenny-mcgoff-international-a-r-evp",
-    "https://www.mediajobsreport.com/articles/the-new-york-times-names-alex-corrigan-cto",
-    "https://www.mediajobsreport.com/articles/krld-raises-72-000-for-make-a-wish-north-texas-radiothon",
-    "https://www.mediajobsreport.com/articles/nexstar-announces-coast-to-coast-countdown-2027-new-years-eve-special",
-    "https://www.mediajobsreport.com/blog/on-the-job-or-out-of-one-you-still-get-to-decide"
+    "https://www.mediajobsreport.com/articles/nab-names-50-finalists-for-2027-crystal-radio-awards",
+    "https://www.mediajobsreport.com/articles/triton-digital-launches-video-podcast-advertising-platform",
+    "https://www.mediajobsreport.com/articles/tunji-balogun-named-president-of-urban-music-at-warner-records",
+    "https://www.mediajobsreport.com/articles/amy-mazzarese-named-2027-miw-digital-mentee-dara-kalvort-selected-as-lead-mentor",
+    "https://www.mediajobsreport.com/articles/naacp-image-awards-to-return-live-on-bet-and-cbs-feb-20",
+    "https://www.mediajobsreport.com/articles/gbh-launches-nuclear-security-education-game-with-carnegie-foundation-support",
+    "https://www.mediajobsreport.com/articles/lainey-wilson-to-headline-dick-clarks-new-years-rockin-eve-2027",
+    "https://www.mediajobsreport.com/blog/if-your-station-isnt-the-all-christmas-station"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nielsen-expands-ad-intel-ai-across-95-global-markets"
+      "link": "https://www.mediajobsreport.com/articles/nab-names-50-finalists-for-2027-crystal-radio-awards"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/iheartmedia-expands-mario-lopez-partnership-with-new-morning-show-and-podcast"
+      "link": "https://www.mediajobsreport.com/articles/triton-digital-launches-video-podcast-advertising-platform"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/ire-and-university-of-florida-launch-5-000-journalism-awards"
+      "link": "https://www.mediajobsreport.com/articles/tunji-balogun-named-president-of-urban-music-at-warner-records"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/warner-chappell-names-kenny-mcgoff-international-a-r-evp"
+      "link": "https://www.mediajobsreport.com/articles/amy-mazzarese-named-2027-miw-digital-mentee-dara-kalvort-selected-as-lead-mentor"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/the-new-york-times-names-alex-corrigan-cto"
+      "link": "https://www.mediajobsreport.com/articles/naacp-image-awards-to-return-live-on-bet-and-cbs-feb-20"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/krld-raises-72-000-for-make-a-wish-north-texas-radiothon"
+      "link": "https://www.mediajobsreport.com/articles/gbh-launches-nuclear-security-education-game-with-carnegie-foundation-support"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nexstar-announces-coast-to-coast-countdown-2027-new-years-eve-special"
+      "link": "https://www.mediajobsreport.com/articles/lainey-wilson-to-headline-dick-clarks-new-years-rockin-eve-2027"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/blog/on-the-job-or-out-of-one-you-still-get-to-decide"
+      "link": "https://www.mediajobsreport.com/blog/if-your-station-isnt-the-all-christmas-station"
     }
   ]
 }

@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Awards",
       "pubDate": "Thu, 03 Dec 2026 21:54:59 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Amy Mazzarese Named 2027 MIW Digital Mentee, Dara Kalvort Selected as Lead Mentor",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Thu, 03 Dec 2026 21:45:55 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Lainey Wilson to Headline Dick Clark’s New Year’s Rockin’ Eve 2027",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Thu, 03 Dec 2026 21:39:41 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Triton Digital Launches Video Podcast Advertising Platform",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Thu, 03 Dec 2026 21:33:46 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Tunji Balogun Named President of Urban Music at Warner Records",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Music Industry",
       "pubDate": "Thu, 03 Dec 2026 21:26:46 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "GBH Launches Nuclear Security Education Game with Carnegie Foundation Support",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Public Media",
       "pubDate": "Thu, 03 Dec 2026 21:21:05 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NAACP Image Awards to Return Live on BET and CBS Feb. 20",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Thu, 03 Dec 2026 21:06:36 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "If Your Station Isn’t The All-Christmas Station",
@@ -62,7 +62,7 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Thu, 03 Dec 2026 16:08:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "University of Florida Spring 2027 Careers in Communication Week Career Fair",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Wed, 02 Dec 2026 16:26:04 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Nielsen Expands Ad Intel AI Across 95+ Global Markets",
@@ -86,7 +86,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Wed, 02 Dec 2026 16:14:25 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "On the Job or Out of One, You Still Get to Decide",
@@ -94,7 +94,7 @@
       "type": "Blog",
       "category": "",
       "pubDate": "Wed, 02 Dec 2026 12:00:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Why Radio Stations Must Think Like Brands to Win Listeners",
