@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "Yung Joc Marks 10 Years in Radio, Morning Show Reaches 21 Markets",
+      "link": "https://www.mediajobsreport.com/articles/yung-joc-marks-10-years-in-radio-morning-show-reaches-21-markets",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Fri, 04 Dec 2026 14:54:07 -0500",
+      "selected": false
+    },
+    {
       "title": "Information Sector Layoffs Rise 51% in October as U.S. Job Openings Reach 7.7 Million",
       "link": "https://www.mediajobsreport.com/articles/information-sector-layoffs-rise-51-in-october-as-u-s-job-openings-reach-7-7-million",
       "type": "News",
@@ -62,14 +70,6 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Thu, 03 Dec 2026 21:33:46 -0500",
-      "selected": true
-    },
-    {
-      "title": "Tunji Balogun Named President of Urban Music at Warner Records",
-      "link": "https://www.mediajobsreport.com/articles/tunji-balogun-named-president-of-urban-music-at-warner-records",
-      "type": "News",
-      "category": "Music Industry",
-      "pubDate": "Thu, 03 Dec 2026 21:26:46 -0500",
       "selected": true
     },
     {
