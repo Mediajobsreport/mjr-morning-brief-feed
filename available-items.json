@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "title": "Information Sector Layoffs Rise 51% in October as U.S. Job Openings Reach 7.7 Million",
+      "link": "https://www.mediajobsreport.com/articles/information-sector-layoffs-rise-51-in-october-as-u-s-job-openings-reach-7-7-million",
+      "type": "News",
+      "category": "Management",
+      "pubDate": "Fri, 04 Dec 2026 14:29:23 -0500",
+      "selected": false
+    },
+    {
+      "title": "Women Podcasters Awards End After Three Years, Citing Financial Challenges",
+      "link": "https://www.mediajobsreport.com/articles/women-podcasters-awards-end-after-three-years-citing-financial-challenges",
+      "type": "News",
+      "category": "Podcasting",
+      "pubDate": "Fri, 04 Dec 2026 14:24:34 -0500",
+      "selected": false
+    },
+    {
+      "title": "Mayflower Marathon Food Drive Provides More Than 1.1 Million Meals",
+      "link": "https://www.mediajobsreport.com/articles/mayflower-marathon-food-drive-provides-more-than-1-1-million-meals",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Fri, 04 Dec 2026 12:01:31 -0500",
+      "selected": false
+    },
+    {
+      "title": "Blake Sebo Named General Manager of WEAU in Eau Claire",
+      "link": "https://www.mediajobsreport.com/articles/blake-sebo-named-general-manager-of-weau-in-eau-claire",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Fri, 04 Dec 2026 11:40:57 -0500",
+      "selected": false
+    },
+    {
       "title": "NAB Names 50 Finalists for 2027 Crystal Radio Awards",
       "link": "https://www.mediajobsreport.com/articles/nab-names-50-finalists-for-2027-crystal-radio-awards",
       "type": "News",
@@ -41,22 +73,6 @@
       "selected": true
     },
     {
-      "title": "GBH Launches Nuclear Security Education Game with Carnegie Foundation Support",
-      "link": "https://www.mediajobsreport.com/articles/gbh-launches-nuclear-security-education-game-with-carnegie-foundation-support",
-      "type": "News",
-      "category": "Public Media",
-      "pubDate": "Thu, 03 Dec 2026 21:21:05 -0500",
-      "selected": true
-    },
-    {
-      "title": "NAACP Image Awards to Return Live on BET and CBS Feb. 20",
-      "link": "https://www.mediajobsreport.com/articles/naacp-image-awards-to-return-live-on-bet-and-cbs-feb-20",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Thu, 03 Dec 2026 21:06:36 -0500",
-      "selected": true
-    },
-    {
       "title": "If Your Station Isn’t The All-Christmas Station",
       "link": "https://www.mediajobsreport.com/blog/if-your-station-isnt-the-all-christmas-station",
       "type": "Blog",
@@ -70,22 +86,6 @@
       "type": "Event",
       "category": "Students",
       "pubDate": "Thu, 03 Dec 2026 11:56:06 -0500",
-      "selected": false
-    },
-    {
-      "title": "iHeartMedia Expands Mario Lopez Partnership with New Morning Show and Podcast",
-      "link": "https://www.mediajobsreport.com/articles/iheartmedia-expands-mario-lopez-partnership-with-new-morning-show-and-podcast",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Wed, 02 Dec 2026 16:26:04 -0500",
-      "selected": false
-    },
-    {
-      "title": "Nielsen Expands Ad Intel AI Across 95+ Global Markets",
-      "link": "https://www.mediajobsreport.com/articles/nielsen-expands-ad-intel-ai-across-95-global-markets",
-      "type": "News",
-      "category": "Research",
-      "pubDate": "Wed, 02 Dec 2026 16:14:25 -0500",
       "selected": false
     },
     {
