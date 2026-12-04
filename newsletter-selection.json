@@ -1,47 +1,32 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/nab-names-50-finalists-for-2027-crystal-radio-awards",
-    "https://www.mediajobsreport.com/articles/triton-digital-launches-video-podcast-advertising-platform",
-    "https://www.mediajobsreport.com/articles/tunji-balogun-named-president-of-urban-music-at-warner-records",
-    "https://www.mediajobsreport.com/articles/amy-mazzarese-named-2027-miw-digital-mentee-dara-kalvort-selected-as-lead-mentor",
-    "https://www.mediajobsreport.com/articles/naacp-image-awards-to-return-live-on-bet-and-cbs-feb-20",
-    "https://www.mediajobsreport.com/articles/gbh-launches-nuclear-security-education-game-with-carnegie-foundation-support",
-    "https://www.mediajobsreport.com/articles/lainey-wilson-to-headline-dick-clarks-new-years-rockin-eve-2027",
-    "https://www.mediajobsreport.com/blog/if-your-station-isnt-the-all-christmas-station"
+    "https://www.mediajobsreport.com/articles/information-sector-layoffs-rise-51-in-october-as-u-s-job-openings-reach-7-7-million",
+    "https://www.mediajobsreport.com/articles/blake-sebo-named-general-manager-of-weau-in-eau-claire",
+    "https://www.mediajobsreport.com/articles/yung-joc-marks-10-years-in-radio-morning-show-reaches-21-markets",
+    "https://www.mediajobsreport.com/articles/women-podcasters-awards-end-after-three-years-citing-financial-challenges",
+    "https://www.mediajobsreport.com/articles/mayflower-marathon-food-drive-provides-more-than-1-1-million-meals"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nab-names-50-finalists-for-2027-crystal-radio-awards"
+      "link": "https://www.mediajobsreport.com/articles/information-sector-layoffs-rise-51-in-october-as-u-s-job-openings-reach-7-7-million"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/triton-digital-launches-video-podcast-advertising-platform"
+      "link": "https://www.mediajobsreport.com/articles/blake-sebo-named-general-manager-of-weau-in-eau-claire"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/tunji-balogun-named-president-of-urban-music-at-warner-records"
+      "link": "https://www.mediajobsreport.com/articles/yung-joc-marks-10-years-in-radio-morning-show-reaches-21-markets"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/amy-mazzarese-named-2027-miw-digital-mentee-dara-kalvort-selected-as-lead-mentor"
+      "link": "https://www.mediajobsreport.com/articles/women-podcasters-awards-end-after-three-years-citing-financial-challenges"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/naacp-image-awards-to-return-live-on-bet-and-cbs-feb-20"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/gbh-launches-nuclear-security-education-game-with-carnegie-foundation-support"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/lainey-wilson-to-headline-dick-clarks-new-years-rockin-eve-2027"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/blog/if-your-station-isnt-the-all-christmas-station"
+      "link": "https://www.mediajobsreport.com/articles/mayflower-marathon-food-drive-provides-more-than-1-1-million-meals"
     }
   ]
 }

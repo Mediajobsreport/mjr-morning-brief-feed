@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Fri, 04 Dec 2026 14:54:07 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Information Sector Layoffs Rise 51% in October as U.S. Job Openings Reach 7.7 Million",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Management",
       "pubDate": "Fri, 04 Dec 2026 14:29:23 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Women Podcasters Awards End After Three Years, Citing Financial Challenges",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Fri, 04 Dec 2026 14:24:34 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Mayflower Marathon Food Drive Provides More Than 1.1 Million Meals",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Fri, 04 Dec 2026 12:01:31 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Blake Sebo Named General Manager of WEAU in Eau Claire",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Fri, 04 Dec 2026 11:40:57 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NAB Names 50 Finalists for 2027 Crystal Radio Awards",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Awards",
       "pubDate": "Thu, 03 Dec 2026 21:54:59 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Amy Mazzarese Named 2027 MIW Digital Mentee, Dara Kalvort Selected as Lead Mentor",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Thu, 03 Dec 2026 21:45:55 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Lainey Wilson to Headline Dick Clark’s New Year’s Rockin’ Eve 2027",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Thu, 03 Dec 2026 21:39:41 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Triton Digital Launches Video Podcast Advertising Platform",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Thu, 03 Dec 2026 21:33:46 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "If Your Station Isn’t The All-Christmas Station",
@@ -78,7 +78,7 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Thu, 03 Dec 2026 16:08:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "University of Florida Spring 2027 Careers in Communication Week Career Fair",
