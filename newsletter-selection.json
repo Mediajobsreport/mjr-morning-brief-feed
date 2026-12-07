@@ -1,32 +1,52 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/information-sector-layoffs-rise-51-in-october-as-u-s-job-openings-reach-7-7-million",
-    "https://www.mediajobsreport.com/articles/blake-sebo-named-general-manager-of-weau-in-eau-claire",
-    "https://www.mediajobsreport.com/articles/yung-joc-marks-10-years-in-radio-morning-show-reaches-21-markets",
-    "https://www.mediajobsreport.com/articles/women-podcasters-awards-end-after-three-years-citing-financial-challenges",
-    "https://www.mediajobsreport.com/articles/mayflower-marathon-food-drive-provides-more-than-1-1-million-meals"
+    "https://www.mediajobsreport.com/articles/2027-golden-globes-full-nominees-list-stallone-to-be-honored",
+    "https://www.mediajobsreport.com/articles/fcc-modernizes-tv-emergency-alert-rules-nab-responds",
+    "https://www.mediajobsreport.com/articles/riley-couture-joins-the-kramer-show-on-baltimores-mix-106-5",
+    "https://www.mediajobsreport.com/articles/nabj-announces-2027-leadership-academy-cohort-of-12-media-professionals",
+    "https://www.mediajobsreport.com/articles/sinclair-names-adam-ware-evp-of-programming-and-content-strategy",
+    "https://www.mediajobsreport.com/articles/new-york-times-to-acquire-letterboxd-for-330-million",
+    "https://www.mediajobsreport.com/articles/lori-flowers-named-miw-board-president-for-2027",
+    "https://www.mediajobsreport.com/articles/jaina-spagis-named-2026-cnn-hero-of-the-year",
+    "https://www.mediajobsreport.com/articles/stingray-names-jeremy-steinberg-president-of-tunein"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/information-sector-layoffs-rise-51-in-october-as-u-s-job-openings-reach-7-7-million"
+      "link": "https://www.mediajobsreport.com/articles/2027-golden-globes-full-nominees-list-stallone-to-be-honored"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/blake-sebo-named-general-manager-of-weau-in-eau-claire"
+      "link": "https://www.mediajobsreport.com/articles/fcc-modernizes-tv-emergency-alert-rules-nab-responds"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/yung-joc-marks-10-years-in-radio-morning-show-reaches-21-markets"
+      "link": "https://www.mediajobsreport.com/articles/riley-couture-joins-the-kramer-show-on-baltimores-mix-106-5"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/women-podcasters-awards-end-after-three-years-citing-financial-challenges"
+      "link": "https://www.mediajobsreport.com/articles/nabj-announces-2027-leadership-academy-cohort-of-12-media-professionals"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/mayflower-marathon-food-drive-provides-more-than-1-1-million-meals"
+      "link": "https://www.mediajobsreport.com/articles/sinclair-names-adam-ware-evp-of-programming-and-content-strategy"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/new-york-times-to-acquire-letterboxd-for-330-million"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/lori-flowers-named-miw-board-president-for-2027"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/jaina-spagis-named-2026-cnn-hero-of-the-year"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/stingray-names-jeremy-steinberg-president-of-tunein"
     }
   ]
 }

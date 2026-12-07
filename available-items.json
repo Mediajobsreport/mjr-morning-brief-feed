@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Mon, 07 Dec 2026 10:36:19 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Sinclair Names Adam Ware EVP of Programming and Content Strategy",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Mon, 07 Dec 2026 10:06:22 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NABJ Announces 2027 Leadership Academy Cohort of 12 Media Professionals",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Mon, 07 Dec 2026 09:58:01 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "FCC Modernizes TV Emergency Alert Rules, NAB Responds",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "FCC",
       "pubDate": "Mon, 07 Dec 2026 09:52:49 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "2027 Golden Globes: Full Nominees List, Stallone to Be Honored",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Awards",
       "pubDate": "Mon, 07 Dec 2026 09:42:38 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Jaina Spagis Named 2026 CNN Hero of the Year",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Awards",
       "pubDate": "Mon, 07 Dec 2026 09:23:46 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "New York Times to Acquire Letterboxd for $330 Million",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Mon, 07 Dec 2026 09:15:17 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Lori Flowers Named MIW Board President for 2027",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Mon, 07 Dec 2026 09:09:17 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Stingray Names Jeremy Steinberg President of TuneIn",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Mon, 07 Dec 2026 09:03:10 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "If Your Station Isn’t The All-Christmas Station",
