@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "title": "Alex Zapata Named News Director of NBC 7 and Telemundo 20 San Diego",
+      "link": "https://www.mediajobsreport.com/articles/alex-zapata-named-news-director-of-nbc-7-and-telemundo-20-san-diego",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Wed, 09 Dec 2026 15:02:09 -0500",
+      "selected": false
+    },
+    {
+      "title": "News/Media Alliance Unveils 2027 State Policy Playbook for Publishers",
+      "link": "https://www.mediajobsreport.com/articles/news-media-alliance-unveils-2027-state-policy-playbook-for-publishers",
+      "type": "News",
+      "category": "Journalism",
+      "pubDate": "Wed, 09 Dec 2026 14:49:46 -0500",
+      "selected": false
+    },
+    {
+      "title": "Billboard and Rolling Stone Return to SXSW 2027 with Major Concert Series",
+      "link": "https://www.mediajobsreport.com/articles/billboard-and-rolling-stone-return-to-sxsw-2027-with-major-concert-series",
+      "type": "News",
+      "category": "Announcements",
+      "pubDate": "Wed, 09 Dec 2026 14:36:27 -0500",
+      "selected": false
+    },
+    {
+      "title": "NBC 5 Chicago Hires Award-Winning Journalist Diana Gutiérrez as Reporter",
+      "link": "https://www.mediajobsreport.com/articles/nbc-5-chicago-hires-award-winning-journalist-diana-guti%C3%A9rrez-as-reporter",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Wed, 09 Dec 2026 14:13:27 -0500",
+      "selected": false
+    },
+    {
+      "title": "MIW Erica Farber Mentorship Applications Close December 10",
+      "link": "https://www.mediajobsreport.com/articles/miw-erica-farber-mentorship-applications-close-december-10",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Wed, 09 Dec 2026 13:44:52 -0500",
+      "selected": false
+    },
+    {
+      "title": "nextKast Adds Browser-Based Recording and Editing for Radio Broadcasters",
+      "link": "https://www.mediajobsreport.com/articles/nextkast-adds-browser-based-recording-and-editing-for-radio-broadcasters",
+      "type": "News",
+      "category": "Technical",
+      "pubDate": "Wed, 09 Dec 2026 13:34:49 -0500",
+      "selected": false
+    },
+    {
+      "title": "Tom Cox Named Cox Media Group President and CEO",
+      "link": "https://www.mediajobsreport.com/articles/tom-cox-named-cox-media-group-president-and-ceo",
+      "type": "News",
+      "category": "Management",
+      "pubDate": "Wed, 09 Dec 2026 13:28:56 -0500",
+      "selected": false
+    },
+    {
+      "title": "When Momentum Disappears, Check What You're Carrying",
+      "link": "https://www.mediajobsreport.com/blog/when-momentum-disappears-check-what-youre-carrying",
+      "type": "Blog",
+      "category": "",
+      "pubDate": "Wed, 09 Dec 2026 12:00:00 -0500",
+      "selected": false
+    },
+    {
       "title": "10 Christmas Myths Debunked: The Truth Behind Holiday Traditions",
       "link": "https://www.mediajobsreport.com/blog/10-christmas-myths-debunked-the-truth-behind-holiday-traditions",
       "type": "Blog",
@@ -22,62 +86,6 @@
       "type": "News",
       "category": "Music Industry",
       "pubDate": "Tue, 08 Dec 2026 14:28:57 -0500",
-      "selected": true
-    },
-    {
-      "title": "Scripps Names Heather Gray Northeast Regional GM",
-      "link": "https://www.mediajobsreport.com/articles/scripps-names-heather-gray-northeast-regional-gm",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Tue, 08 Dec 2026 13:12:32 -0500",
-      "selected": true
-    },
-    {
-      "title": "Kara Edgerson Prepares Future Journalists Through Digital Leadership at Missouri News Network",
-      "link": "https://www.mediajobsreport.com/articles/kara-edgerson-prepares-future-journalists-through-digital-leadership-at-missouri-news-network",
-      "type": "News",
-      "category": "Education",
-      "pubDate": "Tue, 08 Dec 2026 10:47:54 -0500",
-      "selected": true
-    },
-    {
-      "title": "E93’s Wildlyfe Beezy Receives 2026 MLK Drum Major Award for Community Service",
-      "link": "https://www.mediajobsreport.com/articles/e93s-wildlyfe-beezy-receives-2026-mlk-drum-major-award-for-community-service",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Tue, 08 Dec 2026 10:33:50 -0500",
-      "selected": true
-    },
-    {
-      "title": "TikTok Announces 2027 U.S. Awards With Ariana Madix as Host",
-      "link": "https://www.mediajobsreport.com/articles/tiktok-announces-2027-u-s-awards-with-ariana-madix-as-host",
-      "type": "News",
-      "category": "Digital",
-      "pubDate": "Tue, 08 Dec 2026 10:23:32 -0500",
-      "selected": true
-    },
-    {
-      "title": "Dan Seeman Inducted Into Minnesota Broadcasters Hall of Fame",
-      "link": "https://www.mediajobsreport.com/articles/dan-seeman-inducted-into-minnesota-broadcasters-hall-of-fame",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Tue, 08 Dec 2026 10:09:35 -0500",
-      "selected": true
-    },
-    {
-      "title": "Nielsen Restructures Into Four Businesses, Names New Leadership Team",
-      "link": "https://www.mediajobsreport.com/articles/nielsen-restructures-into-four-businesses-names-new-leadership-team",
-      "type": "News",
-      "category": "Research",
-      "pubDate": "Tue, 08 Dec 2026 10:05:49 -0500",
-      "selected": true
-    },
-    {
-      "title": "Nickelodeon Veteran Paula Kaplan Launches Good Roommate Media",
-      "link": "https://www.mediajobsreport.com/articles/nickelodeon-veteran-paula-kaplan-launches-good-roommate-media",
-      "type": "News",
-      "category": "Podcasting",
-      "pubDate": "Tue, 08 Dec 2026 09:52:58 -0500",
       "selected": true
     },
     {
@@ -174,14 +182,6 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Wed, 18 Nov 2026 09:00:00 -0500",
-      "selected": false
-    },
-    {
-      "title": "It is Not a Have To. It Is a Choice. And It Is All Yours.",
-      "link": "https://www.mediajobsreport.com/blog/it-is-not-a-have-to-it-is-a-choice-and-it-is-all-yours",
-      "type": "Blog",
-      "category": "Sales",
-      "pubDate": "Sun, 15 Nov 2026 07:28:00 -0500",
       "selected": false
     },
     {
