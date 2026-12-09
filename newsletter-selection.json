@@ -1,52 +1,47 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/nielsen-restructures-into-four-businesses-names-new-leadership-team",
-    "https://www.mediajobsreport.com/articles/dan-seeman-inducted-into-minnesota-broadcasters-hall-of-fame",
-    "https://www.mediajobsreport.com/articles/warner-chappell-promotes-ashley-winton-to-evp-of-global-creative-services",
-    "https://www.mediajobsreport.com/articles/scripps-names-heather-gray-northeast-regional-gm",
-    "https://www.mediajobsreport.com/articles/e93s-wildlyfe-beezy-receives-2026-mlk-drum-major-award-for-community-service",
-    "https://www.mediajobsreport.com/articles/kara-edgerson-prepares-future-journalists-through-digital-leadership-at-missouri-news-network",
-    "https://www.mediajobsreport.com/articles/tiktok-announces-2027-u-s-awards-with-ariana-madix-as-host",
-    "https://www.mediajobsreport.com/articles/cumulus-media-expands-eastlan-ratings-to-10-markets",
-    "https://www.mediajobsreport.com/articles/nickelodeon-veteran-paula-kaplan-launches-good-roommate-media"
+    "https://www.mediajobsreport.com/articles/tom-cox-named-cox-media-group-president-and-ceo",
+    "https://www.mediajobsreport.com/articles/miw-erica-farber-mentorship-applications-close-december-10",
+    "https://www.mediajobsreport.com/articles/alex-zapata-named-news-director-of-nbc-7-and-telemundo-20-san-diego",
+    "https://www.mediajobsreport.com/articles/news-media-alliance-unveils-2027-state-policy-playbook-for-publishers",
+    "https://www.mediajobsreport.com/articles/billboard-and-rolling-stone-return-to-sxsw-2027-with-major-concert-series",
+    "https://www.mediajobsreport.com/articles/nextkast-adds-browser-based-recording-and-editing-for-radio-broadcasters",
+    "https://www.mediajobsreport.com/articles/nbc-5-chicago-hires-award-winning-journalist-diana-guti%C3%A9rrez-as-reporter",
+    "https://www.mediajobsreport.com/blog/when-momentum-disappears-check-what-youre-carrying"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nielsen-restructures-into-four-businesses-names-new-leadership-team"
+      "link": "https://www.mediajobsreport.com/articles/tom-cox-named-cox-media-group-president-and-ceo"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/dan-seeman-inducted-into-minnesota-broadcasters-hall-of-fame"
+      "link": "https://www.mediajobsreport.com/articles/miw-erica-farber-mentorship-applications-close-december-10"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/warner-chappell-promotes-ashley-winton-to-evp-of-global-creative-services"
+      "link": "https://www.mediajobsreport.com/articles/alex-zapata-named-news-director-of-nbc-7-and-telemundo-20-san-diego"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/scripps-names-heather-gray-northeast-regional-gm"
+      "link": "https://www.mediajobsreport.com/articles/news-media-alliance-unveils-2027-state-policy-playbook-for-publishers"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/e93s-wildlyfe-beezy-receives-2026-mlk-drum-major-award-for-community-service"
+      "link": "https://www.mediajobsreport.com/articles/billboard-and-rolling-stone-return-to-sxsw-2027-with-major-concert-series"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/kara-edgerson-prepares-future-journalists-through-digital-leadership-at-missouri-news-network"
+      "link": "https://www.mediajobsreport.com/articles/nextkast-adds-browser-based-recording-and-editing-for-radio-broadcasters"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/tiktok-announces-2027-u-s-awards-with-ariana-madix-as-host"
+      "link": "https://www.mediajobsreport.com/articles/nbc-5-chicago-hires-award-winning-journalist-diana-guti%C3%A9rrez-as-reporter"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/cumulus-media-expands-eastlan-ratings-to-10-markets"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nickelodeon-veteran-paula-kaplan-launches-good-roommate-media"
+      "link": "https://www.mediajobsreport.com/blog/when-momentum-disappears-check-what-youre-carrying"
     }
   ]
 }

@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Wed, 09 Dec 2026 15:02:09 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "News/Media Alliance Unveils 2027 State Policy Playbook for Publishers",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Wed, 09 Dec 2026 14:49:46 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Billboard and Rolling Stone Return to SXSW 2027 with Major Concert Series",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Announcements",
       "pubDate": "Wed, 09 Dec 2026 14:36:27 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NBC 5 Chicago Hires Award-Winning Journalist Diana Gutiérrez as Reporter",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Wed, 09 Dec 2026 14:13:27 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "MIW Erica Farber Mentorship Applications Close December 10",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Wed, 09 Dec 2026 13:44:52 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "nextKast Adds Browser-Based Recording and Editing for Radio Broadcasters",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Wed, 09 Dec 2026 13:34:49 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Tom Cox Named Cox Media Group President and CEO",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Management",
       "pubDate": "Wed, 09 Dec 2026 13:28:56 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "When Momentum Disappears, Check What You're Carrying",
@@ -62,7 +62,7 @@
       "type": "Blog",
       "category": "",
       "pubDate": "Wed, 09 Dec 2026 12:00:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "10 Christmas Myths Debunked: The Truth Behind Holiday Traditions",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Tue, 08 Dec 2026 15:59:01 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Warner Chappell Promotes Ashley Winton to EVP of Global Creative Services",
@@ -86,7 +86,7 @@
       "type": "News",
       "category": "Music Industry",
       "pubDate": "Tue, 08 Dec 2026 14:28:57 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "If Your Station Isn’t The All-Christmas Station",
