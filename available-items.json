@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Thu, 10 Dec 2026 17:14:38 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "iHeartMedia and Empire State Building Announce Hilary Duff Holiday Music and Light Show",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Thu, 10 Dec 2026 17:07:34 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NBC Celebrates 100 Years With Star-Studded Live Special and Musical Performances",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Public Media",
       "pubDate": "Thu, 10 Dec 2026 16:49:18 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Country 102.5 Raises Over $20,000 and Fills Semi-Truck With Toys at Acoustic Christmas",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Thu, 10 Dec 2026 16:44:20 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "CMA Foundation Names 227 Music Teachers of Excellence Semifinalists",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Music Industry",
       "pubDate": "Thu, 10 Dec 2026 16:33:35 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Alex Zapata Named News Director of NBC 7 and Telemundo 20 San Diego",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Wed, 09 Dec 2026 15:02:09 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "News/Media Alliance Unveils 2027 State Policy Playbook for Publishers",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Wed, 09 Dec 2026 14:49:46 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Billboard and Rolling Stone Return to SXSW 2027 with Major Concert Series",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Announcements",
       "pubDate": "Wed, 09 Dec 2026 14:36:27 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "When Momentum Disappears, Check What You're Carrying",
@@ -78,7 +78,7 @@
       "type": "Blog",
       "category": "",
       "pubDate": "Wed, 09 Dec 2026 12:00:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "10 Christmas Myths Debunked: The Truth Behind Holiday Traditions",

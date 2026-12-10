@@ -1,47 +1,32 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/tom-cox-named-cox-media-group-president-and-ceo",
-    "https://www.mediajobsreport.com/articles/miw-erica-farber-mentorship-applications-close-december-10",
-    "https://www.mediajobsreport.com/articles/alex-zapata-named-news-director-of-nbc-7-and-telemundo-20-san-diego",
-    "https://www.mediajobsreport.com/articles/news-media-alliance-unveils-2027-state-policy-playbook-for-publishers",
-    "https://www.mediajobsreport.com/articles/billboard-and-rolling-stone-return-to-sxsw-2027-with-major-concert-series",
-    "https://www.mediajobsreport.com/articles/nextkast-adds-browser-based-recording-and-editing-for-radio-broadcasters",
-    "https://www.mediajobsreport.com/articles/nbc-5-chicago-hires-award-winning-journalist-diana-guti%C3%A9rrez-as-reporter",
-    "https://www.mediajobsreport.com/blog/when-momentum-disappears-check-what-youre-carrying"
+    "https://www.mediajobsreport.com/articles/pbs-and-nielsen-expand-tv-and-streaming-measurement-partnership",
+    "https://www.mediajobsreport.com/articles/iheartmedia-and-empire-state-building-announce-hilary-duff-holiday-music-and-light-show",
+    "https://www.mediajobsreport.com/articles/triton-digital-launches-tap-agentic-to-bring-ai-powered-advertising-to-audio-publishers",
+    "https://www.mediajobsreport.com/articles/cma-foundation-names-227-music-teachers-of-excellence-semifinalists",
+    "https://www.mediajobsreport.com/articles/country-102-5-raises-over-20-000-and-fills-semi-truck-with-toys-at-acoustic-christmas"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/tom-cox-named-cox-media-group-president-and-ceo"
+      "link": "https://www.mediajobsreport.com/articles/pbs-and-nielsen-expand-tv-and-streaming-measurement-partnership"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/miw-erica-farber-mentorship-applications-close-december-10"
+      "link": "https://www.mediajobsreport.com/articles/iheartmedia-and-empire-state-building-announce-hilary-duff-holiday-music-and-light-show"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/alex-zapata-named-news-director-of-nbc-7-and-telemundo-20-san-diego"
+      "link": "https://www.mediajobsreport.com/articles/triton-digital-launches-tap-agentic-to-bring-ai-powered-advertising-to-audio-publishers"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/news-media-alliance-unveils-2027-state-policy-playbook-for-publishers"
+      "link": "https://www.mediajobsreport.com/articles/cma-foundation-names-227-music-teachers-of-excellence-semifinalists"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/billboard-and-rolling-stone-return-to-sxsw-2027-with-major-concert-series"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nextkast-adds-browser-based-recording-and-editing-for-radio-broadcasters"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nbc-5-chicago-hires-award-winning-journalist-diana-guti%C3%A9rrez-as-reporter"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/blog/when-momentum-disappears-check-what-youre-carrying"
+      "link": "https://www.mediajobsreport.com/articles/country-102-5-raises-over-20-000-and-fills-semi-truck-with-toys-at-acoustic-christmas"
     }
   ]
 }
