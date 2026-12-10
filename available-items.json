@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "Triton Digital Launches TAP Agentic to Bring AI-Powered Advertising to Audio Publishers",
+      "link": "https://www.mediajobsreport.com/articles/triton-digital-launches-tap-agentic-to-bring-ai-powered-advertising-to-audio-publishers",
+      "type": "News",
+      "category": "Digital",
+      "pubDate": "Thu, 10 Dec 2026 17:14:38 -0500",
+      "selected": false
+    },
+    {
+      "title": "iHeartMedia and Empire State Building Announce Hilary Duff Holiday Music and Light Show",
+      "link": "https://www.mediajobsreport.com/articles/iheartmedia-and-empire-state-building-announce-hilary-duff-holiday-music-and-light-show",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Thu, 10 Dec 2026 17:07:34 -0500",
+      "selected": false
+    },
+    {
+      "title": "NBC Celebrates 100 Years With Star-Studded Live Special and Musical Performances",
+      "link": "https://www.mediajobsreport.com/articles/nbc-celebrates-100-years-with-star-studded-live-special-and-musical-performances",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Thu, 10 Dec 2026 16:56:55 -0500",
+      "selected": false
+    },
+    {
+      "title": "PBS and Nielsen Expand TV and Streaming Measurement Partnership",
+      "link": "https://www.mediajobsreport.com/articles/pbs-and-nielsen-expand-tv-and-streaming-measurement-partnership",
+      "type": "News",
+      "category": "Public Media",
+      "pubDate": "Thu, 10 Dec 2026 16:49:18 -0500",
+      "selected": false
+    },
+    {
+      "title": "Country 102.5 Raises Over $20,000 and Fills Semi-Truck With Toys at Acoustic Christmas",
+      "link": "https://www.mediajobsreport.com/articles/country-102-5-raises-over-20-000-and-fills-semi-truck-with-toys-at-acoustic-christmas",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Thu, 10 Dec 2026 16:44:20 -0500",
+      "selected": false
+    },
+    {
+      "title": "CMA Foundation Names 227 Music Teachers of Excellence Semifinalists",
+      "link": "https://www.mediajobsreport.com/articles/cma-foundation-names-227-music-teachers-of-excellence-semifinalists",
+      "type": "News",
+      "category": "Music Industry",
+      "pubDate": "Thu, 10 Dec 2026 16:33:35 -0500",
+      "selected": false
+    },
+    {
       "title": "Alex Zapata Named News Director of NBC 7 and Telemundo 20 San Diego",
       "link": "https://www.mediajobsreport.com/articles/alex-zapata-named-news-director-of-nbc-7-and-telemundo-20-san-diego",
       "type": "News",
@@ -25,38 +73,6 @@
       "selected": true
     },
     {
-      "title": "NBC 5 Chicago Hires Award-Winning Journalist Diana Gutiérrez as Reporter",
-      "link": "https://www.mediajobsreport.com/articles/nbc-5-chicago-hires-award-winning-journalist-diana-guti%C3%A9rrez-as-reporter",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Wed, 09 Dec 2026 14:13:27 -0500",
-      "selected": true
-    },
-    {
-      "title": "MIW Erica Farber Mentorship Applications Close December 10",
-      "link": "https://www.mediajobsreport.com/articles/miw-erica-farber-mentorship-applications-close-december-10",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Wed, 09 Dec 2026 13:44:52 -0500",
-      "selected": true
-    },
-    {
-      "title": "nextKast Adds Browser-Based Recording and Editing for Radio Broadcasters",
-      "link": "https://www.mediajobsreport.com/articles/nextkast-adds-browser-based-recording-and-editing-for-radio-broadcasters",
-      "type": "News",
-      "category": "Technical",
-      "pubDate": "Wed, 09 Dec 2026 13:34:49 -0500",
-      "selected": true
-    },
-    {
-      "title": "Tom Cox Named Cox Media Group President and CEO",
-      "link": "https://www.mediajobsreport.com/articles/tom-cox-named-cox-media-group-president-and-ceo",
-      "type": "News",
-      "category": "Management",
-      "pubDate": "Wed, 09 Dec 2026 13:28:56 -0500",
-      "selected": true
-    },
-    {
       "title": "When Momentum Disappears, Check What You're Carrying",
       "link": "https://www.mediajobsreport.com/blog/when-momentum-disappears-check-what-youre-carrying",
       "type": "Blog",
@@ -70,22 +86,6 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 08 Dec 2026 17:15:00 -0500",
-      "selected": false
-    },
-    {
-      "title": "Cumulus Media Expands Eastlan Ratings to 10 Markets",
-      "link": "https://www.mediajobsreport.com/articles/cumulus-media-expands-eastlan-ratings-to-10-markets",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Tue, 08 Dec 2026 15:59:01 -0500",
-      "selected": false
-    },
-    {
-      "title": "Warner Chappell Promotes Ashley Winton to EVP of Global Creative Services",
-      "link": "https://www.mediajobsreport.com/articles/warner-chappell-promotes-ashley-winton-to-evp-of-global-creative-services",
-      "type": "News",
-      "category": "Music Industry",
-      "pubDate": "Tue, 08 Dec 2026 14:28:57 -0500",
       "selected": false
     },
     {
