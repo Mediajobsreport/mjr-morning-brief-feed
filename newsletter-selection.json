@@ -1,32 +1,47 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/pbs-and-nielsen-expand-tv-and-streaming-measurement-partnership",
-    "https://www.mediajobsreport.com/articles/iheartmedia-and-empire-state-building-announce-hilary-duff-holiday-music-and-light-show",
-    "https://www.mediajobsreport.com/articles/triton-digital-launches-tap-agentic-to-bring-ai-powered-advertising-to-audio-publishers",
-    "https://www.mediajobsreport.com/articles/cma-foundation-names-227-music-teachers-of-excellence-semifinalists",
-    "https://www.mediajobsreport.com/articles/country-102-5-raises-over-20-000-and-fills-semi-truck-with-toys-at-acoustic-christmas"
+    "https://www.mediajobsreport.com/articles/edison-research-reveals-top-10-audio-trends-of-2026",
+    "https://www.mediajobsreport.com/articles/iheart-leads-podtracs-november-2026-podcast-rankings-as-the-daily-takes-top-u-s-podcast-spot",
+    "https://www.mediajobsreport.com/articles/warner-music-group-announces-global-sync-leadership-team",
+    "https://www.mediajobsreport.com/articles/ire-launches-150-000-investigative-journalism-prize-for-2027",
+    "https://www.mediajobsreport.com/articles/televisaunivision-names-juan-pablo-newman-ceo",
+    "https://www.mediajobsreport.com/articles/open-campus-adds-four-newsrooms-to-community-college-project",
+    "https://www.mediajobsreport.com/articles/centricity-music-promotes-sarah-shinn-adds-isaac-hubbard-to-national-radio-promotions-team",
+    "https://www.mediajobsreport.com/articles/nfl-dominates-nielsens-top-25-live-sports-telecasts-as-college-football-championships-draw-millions"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/pbs-and-nielsen-expand-tv-and-streaming-measurement-partnership"
+      "link": "https://www.mediajobsreport.com/articles/edison-research-reveals-top-10-audio-trends-of-2026"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/iheartmedia-and-empire-state-building-announce-hilary-duff-holiday-music-and-light-show"
+      "link": "https://www.mediajobsreport.com/articles/iheart-leads-podtracs-november-2026-podcast-rankings-as-the-daily-takes-top-u-s-podcast-spot"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/triton-digital-launches-tap-agentic-to-bring-ai-powered-advertising-to-audio-publishers"
+      "link": "https://www.mediajobsreport.com/articles/warner-music-group-announces-global-sync-leadership-team"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/cma-foundation-names-227-music-teachers-of-excellence-semifinalists"
+      "link": "https://www.mediajobsreport.com/articles/ire-launches-150-000-investigative-journalism-prize-for-2027"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/country-102-5-raises-over-20-000-and-fills-semi-truck-with-toys-at-acoustic-christmas"
+      "link": "https://www.mediajobsreport.com/articles/televisaunivision-names-juan-pablo-newman-ceo"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/open-campus-adds-four-newsrooms-to-community-college-project"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/centricity-music-promotes-sarah-shinn-adds-isaac-hubbard-to-national-radio-promotions-team"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/nfl-dominates-nielsens-top-25-live-sports-telecasts-as-college-football-championships-draw-millions"
     }
   ]
 }

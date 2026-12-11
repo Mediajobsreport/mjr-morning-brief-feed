@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Fri, 11 Dec 2026 13:51:34 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "IRE Launches $150,000 Investigative Journalism Prize for 2027",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Fri, 11 Dec 2026 13:29:55 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "TelevisaUnivision Names Juan Pablo Newman CEO",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Fri, 11 Dec 2026 13:17:18 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Open Campus Adds Four Newsrooms to Community College Project",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Education",
       "pubDate": "Fri, 11 Dec 2026 13:04:05 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Centricity Music Promotes Sarah Shinn, Adds Isaac Hubbard to National Radio Promotions Team",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Music Industry",
       "pubDate": "Fri, 11 Dec 2026 12:24:54 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NFL Dominates Nielsen's Top 25 Live Sports Telecasts as College Football Championships Draw Millions",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Fri, 11 Dec 2026 12:16:31 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Edison Research Reveals Top 10 Audio Trends of 2026",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Fri, 11 Dec 2026 11:55:12 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Warner Music Group Announces Global Sync Leadership Team",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Music Industry",
       "pubDate": "Fri, 11 Dec 2026 11:47:39 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Triton Digital Launches TAP Agentic to Bring AI-Powered Advertising to Audio Publishers",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Thu, 10 Dec 2026 17:14:38 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "When Momentum Disappears, Check What You're Carrying",
