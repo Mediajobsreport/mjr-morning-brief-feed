@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "LMA Opens Applications for Chicago Journalism Sustainability Accelerator",
+      "link": "https://www.mediajobsreport.com/articles/lma-opens-applications-for-chicago-journalism-sustainability-accelerator",
+      "type": "News",
+      "category": "Journalism",
+      "pubDate": "Mon, 14 Dec 2026 15:59:37 -0500",
+      "selected": false
+    },
+    {
+      "title": "104.1 KRBE Raises $145,324 for Texas Children’s Through Fifth Annual Houston’s Little Heroes Fundraiser",
+      "link": "https://www.mediajobsreport.com/articles/104-1-krbe-raises-145-324-for-texas-childrens-through-fifth-annual-houstons-little-heroes-fundraiser",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Mon, 14 Dec 2026 15:42:20 -0500",
+      "selected": false
+    },
+    {
+      "title": "Broadcast Electronics Names Charles Sotto Western Regional Sales Manager",
+      "link": "https://www.mediajobsreport.com/articles/broadcast-electronics-names-charles-sotto-western-regional-sales-manager",
+      "type": "News",
+      "category": "Technical",
+      "pubDate": "Mon, 14 Dec 2026 15:32:52 -0500",
+      "selected": false
+    },
+    {
+      "title": "Nielsen Expands Ad Measurement With Microsoft Advertising Integration",
+      "link": "https://www.mediajobsreport.com/articles/nielsen-expands-ad-measurement-with-microsoft-advertising-integration",
+      "type": "News",
+      "category": "Digital",
+      "pubDate": "Mon, 14 Dec 2026 15:14:31 -0500",
+      "selected": false
+    },
+    {
+      "title": "99.1 PLR's Chaz & AJ Toy Drive Raises $230,000 for Connecticut Families",
+      "link": "https://www.mediajobsreport.com/articles/99-1-plrs-chaz-aj-toy-drive-raises-230-000-for-connecticut-families",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Mon, 14 Dec 2026 15:00:05 -0500",
+      "selected": false
+    },
+    {
+      "title": "Jenny Polzin Named 2027 MIW NABLF LAUNCH Mentee",
+      "link": "https://www.mediajobsreport.com/articles/jenny-polzin-named-2027-miw-nablf-launch-mentee",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Mon, 14 Dec 2026 14:19:40 -0500",
+      "selected": false
+    },
+    {
       "title": "Burnout",
       "link": "https://www.mediajobsreport.com/blog/burnout",
       "type": "Blog",
@@ -31,54 +79,6 @@
       "category": "Television",
       "pubDate": "Fri, 11 Dec 2026 13:17:18 -0500",
       "selected": true
-    },
-    {
-      "title": "Open Campus Adds Four Newsrooms to Community College Project",
-      "link": "https://www.mediajobsreport.com/articles/open-campus-adds-four-newsrooms-to-community-college-project",
-      "type": "News",
-      "category": "Education",
-      "pubDate": "Fri, 11 Dec 2026 13:04:05 -0500",
-      "selected": true
-    },
-    {
-      "title": "Centricity Music Promotes Sarah Shinn, Adds Isaac Hubbard to National Radio Promotions Team",
-      "link": "https://www.mediajobsreport.com/articles/centricity-music-promotes-sarah-shinn-adds-isaac-hubbard-to-national-radio-promotions-team",
-      "type": "News",
-      "category": "Music Industry",
-      "pubDate": "Fri, 11 Dec 2026 12:24:54 -0500",
-      "selected": true
-    },
-    {
-      "title": "NFL Dominates Nielsen's Top 25 Live Sports Telecasts as College Football Championships Draw Millions",
-      "link": "https://www.mediajobsreport.com/articles/nfl-dominates-nielsens-top-25-live-sports-telecasts-as-college-football-championships-draw-millions",
-      "type": "News",
-      "category": "Research",
-      "pubDate": "Fri, 11 Dec 2026 12:16:31 -0500",
-      "selected": true
-    },
-    {
-      "title": "Edison Research Reveals Top 10 Audio Trends of 2026",
-      "link": "https://www.mediajobsreport.com/articles/edison-research-reveals-top-10-audio-trends-of-2026",
-      "type": "News",
-      "category": "Research",
-      "pubDate": "Fri, 11 Dec 2026 11:55:12 -0500",
-      "selected": true
-    },
-    {
-      "title": "Warner Music Group Announces Global Sync Leadership Team",
-      "link": "https://www.mediajobsreport.com/articles/warner-music-group-announces-global-sync-leadership-team",
-      "type": "News",
-      "category": "Music Industry",
-      "pubDate": "Fri, 11 Dec 2026 11:47:39 -0500",
-      "selected": true
-    },
-    {
-      "title": "Triton Digital Launches TAP Agentic to Bring AI-Powered Advertising to Audio Publishers",
-      "link": "https://www.mediajobsreport.com/articles/triton-digital-launches-tap-agentic-to-bring-ai-powered-advertising-to-audio-publishers",
-      "type": "News",
-      "category": "Digital",
-      "pubDate": "Thu, 10 Dec 2026 17:14:38 -0500",
-      "selected": false
     },
     {
       "title": "When Momentum Disappears, Check What You're Carrying",
