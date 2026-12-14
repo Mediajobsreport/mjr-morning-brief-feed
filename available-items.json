@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Mon, 14 Dec 2026 15:59:37 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "104.1 KRBE Raises $145,324 for Texas Children’s Through Fifth Annual Houston’s Little Heroes Fundraiser",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Mon, 14 Dec 2026 15:42:20 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Broadcast Electronics Names Charles Sotto Western Regional Sales Manager",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Mon, 14 Dec 2026 15:32:52 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Nielsen Expands Ad Measurement With Microsoft Advertising Integration",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Mon, 14 Dec 2026 15:14:31 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "99.1 PLR's Chaz & AJ Toy Drive Raises $230,000 for Connecticut Families",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Mon, 14 Dec 2026 15:00:05 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Jenny Polzin Named 2027 MIW NABLF LAUNCH Mentee",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Mon, 14 Dec 2026 14:19:40 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Burnout",
@@ -54,7 +54,7 @@
       "type": "Blog",
       "category": "Sales",
       "pubDate": "Sun, 13 Dec 2026 08:08:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "iHeart Leads Podtrac's November 2026 Podcast Rankings as The Daily Takes Top U.S. Podcast Spot",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Fri, 11 Dec 2026 13:51:34 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "IRE Launches $150,000 Investigative Journalism Prize for 2027",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Fri, 11 Dec 2026 13:29:55 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "TelevisaUnivision Names Juan Pablo Newman CEO",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Fri, 11 Dec 2026 13:17:18 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "When Momentum Disappears, Check What You're Carrying",

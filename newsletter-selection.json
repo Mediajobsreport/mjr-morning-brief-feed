@@ -1,47 +1,42 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/edison-research-reveals-top-10-audio-trends-of-2026",
-    "https://www.mediajobsreport.com/articles/iheart-leads-podtracs-november-2026-podcast-rankings-as-the-daily-takes-top-u-s-podcast-spot",
-    "https://www.mediajobsreport.com/articles/warner-music-group-announces-global-sync-leadership-team",
-    "https://www.mediajobsreport.com/articles/ire-launches-150-000-investigative-journalism-prize-for-2027",
-    "https://www.mediajobsreport.com/articles/televisaunivision-names-juan-pablo-newman-ceo",
-    "https://www.mediajobsreport.com/articles/open-campus-adds-four-newsrooms-to-community-college-project",
-    "https://www.mediajobsreport.com/articles/centricity-music-promotes-sarah-shinn-adds-isaac-hubbard-to-national-radio-promotions-team",
-    "https://www.mediajobsreport.com/articles/nfl-dominates-nielsens-top-25-live-sports-telecasts-as-college-football-championships-draw-millions"
+    "https://www.mediajobsreport.com/blog/burnout",
+    "https://www.mediajobsreport.com/articles/lma-opens-applications-for-chicago-journalism-sustainability-accelerator",
+    "https://www.mediajobsreport.com/articles/jenny-polzin-named-2027-miw-nablf-launch-mentee",
+    "https://www.mediajobsreport.com/articles/broadcast-electronics-names-charles-sotto-western-regional-sales-manager",
+    "https://www.mediajobsreport.com/articles/104-1-krbe-raises-145-324-for-texas-childrens-through-fifth-annual-houstons-little-heroes-fundraiser",
+    "https://www.mediajobsreport.com/articles/nielsen-expands-ad-measurement-with-microsoft-advertising-integration",
+    "https://www.mediajobsreport.com/articles/99-1-plrs-chaz-aj-toy-drive-raises-230-000-for-connecticut-families"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/edison-research-reveals-top-10-audio-trends-of-2026"
+      "link": "https://www.mediajobsreport.com/blog/burnout"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/iheart-leads-podtracs-november-2026-podcast-rankings-as-the-daily-takes-top-u-s-podcast-spot"
+      "link": "https://www.mediajobsreport.com/articles/lma-opens-applications-for-chicago-journalism-sustainability-accelerator"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/warner-music-group-announces-global-sync-leadership-team"
+      "link": "https://www.mediajobsreport.com/articles/jenny-polzin-named-2027-miw-nablf-launch-mentee"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/ire-launches-150-000-investigative-journalism-prize-for-2027"
+      "link": "https://www.mediajobsreport.com/articles/broadcast-electronics-names-charles-sotto-western-regional-sales-manager"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/televisaunivision-names-juan-pablo-newman-ceo"
+      "link": "https://www.mediajobsreport.com/articles/104-1-krbe-raises-145-324-for-texas-childrens-through-fifth-annual-houstons-little-heroes-fundraiser"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/open-campus-adds-four-newsrooms-to-community-college-project"
+      "link": "https://www.mediajobsreport.com/articles/nielsen-expands-ad-measurement-with-microsoft-advertising-integration"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/centricity-music-promotes-sarah-shinn-adds-isaac-hubbard-to-national-radio-promotions-team"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nfl-dominates-nielsens-top-25-live-sports-telecasts-as-college-football-championships-draw-millions"
+      "link": "https://www.mediajobsreport.com/articles/99-1-plrs-chaz-aj-toy-drive-raises-230-000-for-connecticut-families"
     }
   ]
 }
