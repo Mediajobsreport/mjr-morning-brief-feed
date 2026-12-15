@@ -6,7 +6,7 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 15 Dec 2026 16:45:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "BIG 98.1 Raises $260,478 for CHOP in 25th Annual Radiothon",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Tue, 15 Dec 2026 16:26:48 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Charter Q4 and Full-Year 2026 Earnings Webcast Set for January 29",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Financial",
       "pubDate": "Tue, 15 Dec 2026 15:28:51 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Quu Promotes Ben Husmann to VP of Product",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Tue, 15 Dec 2026 15:11:47 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Sinclair Names Todd Ricke GM of San Antonio TV Stations",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Tue, 15 Dec 2026 15:04:36 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "WKML Raises Record $220,528 for St. Jude in 40th Annual Radiothon",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Tue, 15 Dec 2026 15:02:13 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Queen Latifah to Host 2027 American Music Awards on CBS",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Awards",
       "pubDate": "Tue, 15 Dec 2026 14:52:07 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "LMA Opens Applications for Chicago Journalism Sustainability Accelerator",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Mon, 14 Dec 2026 15:59:37 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "104.1 KRBE Raises $145,324 for Texas Children’s Through Fifth Annual Houston’s Little Heroes Fundraiser",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Mon, 14 Dec 2026 15:42:20 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Broadcast Electronics Names Charles Sotto Western Regional Sales Manager",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Mon, 14 Dec 2026 15:32:52 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Burnout",
@@ -86,7 +86,7 @@
       "type": "Blog",
       "category": "Sales",
       "pubDate": "Sun, 13 Dec 2026 08:08:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "When Momentum Disappears, Check What You're Carrying",
