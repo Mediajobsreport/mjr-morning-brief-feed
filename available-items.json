@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "title": "20 Surprising Christmas Facts You Probably Didn't Know",
+      "link": "https://www.mediajobsreport.com/blog/20-surprising-christmas-facts-you-probably-didnt-know",
+      "type": "Blog",
+      "category": "Programming",
+      "pubDate": "Tue, 15 Dec 2026 16:45:00 -0500",
+      "selected": false
+    },
+    {
+      "title": "BIG 98.1 Raises $260,478 for CHOP in 25th Annual Radiothon",
+      "link": "https://www.mediajobsreport.com/articles/big-98-1-raises-260-478-for-chop-in-25th-annual-radiothon",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Tue, 15 Dec 2026 16:26:48 -0500",
+      "selected": false
+    },
+    {
+      "title": "Charter Q4 and Full-Year 2026 Earnings Webcast Set for January 29",
+      "link": "https://www.mediajobsreport.com/articles/charter-q4-and-full-year-2026-earnings-webcast-set-for-january-29",
+      "type": "News",
+      "category": "Financial",
+      "pubDate": "Tue, 15 Dec 2026 15:28:51 -0500",
+      "selected": false
+    },
+    {
+      "title": "Quu Promotes Ben Husmann to VP of Product",
+      "link": "https://www.mediajobsreport.com/articles/quu-promotes-ben-husmann-to-vp-of-product",
+      "type": "News",
+      "category": "Technical",
+      "pubDate": "Tue, 15 Dec 2026 15:11:47 -0500",
+      "selected": false
+    },
+    {
+      "title": "Sinclair Names Todd Ricke GM of San Antonio TV Stations",
+      "link": "https://www.mediajobsreport.com/articles/sinclair-names-todd-ricke-gm-of-san-antonio-tv-stations",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Tue, 15 Dec 2026 15:04:36 -0500",
+      "selected": false
+    },
+    {
+      "title": "WKML Raises Record $220,528 for St. Jude in 40th Annual Radiothon",
+      "link": "https://www.mediajobsreport.com/articles/wkml-raises-record-220-528-for-st-jude-in-40th-annual-radiothon",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Tue, 15 Dec 2026 15:02:13 -0500",
+      "selected": false
+    },
+    {
+      "title": "Queen Latifah to Host 2027 American Music Awards on CBS",
+      "link": "https://www.mediajobsreport.com/articles/queen-latifah-to-host-2027-american-music-awards-on-cbs",
+      "type": "News",
+      "category": "Awards",
+      "pubDate": "Tue, 15 Dec 2026 14:52:07 -0500",
+      "selected": false
+    },
+    {
       "title": "LMA Opens Applications for Chicago Journalism Sustainability Accelerator",
       "link": "https://www.mediajobsreport.com/articles/lma-opens-applications-for-chicago-journalism-sustainability-accelerator",
       "type": "News",
@@ -25,60 +81,12 @@
       "selected": true
     },
     {
-      "title": "Nielsen Expands Ad Measurement With Microsoft Advertising Integration",
-      "link": "https://www.mediajobsreport.com/articles/nielsen-expands-ad-measurement-with-microsoft-advertising-integration",
-      "type": "News",
-      "category": "Digital",
-      "pubDate": "Mon, 14 Dec 2026 15:14:31 -0500",
-      "selected": true
-    },
-    {
-      "title": "99.1 PLR's Chaz & AJ Toy Drive Raises $230,000 for Connecticut Families",
-      "link": "https://www.mediajobsreport.com/articles/99-1-plrs-chaz-aj-toy-drive-raises-230-000-for-connecticut-families",
-      "type": "News",
-      "category": "Community Service",
-      "pubDate": "Mon, 14 Dec 2026 15:00:05 -0500",
-      "selected": true
-    },
-    {
-      "title": "Jenny Polzin Named 2027 MIW NABLF LAUNCH Mentee",
-      "link": "https://www.mediajobsreport.com/articles/jenny-polzin-named-2027-miw-nablf-launch-mentee",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Mon, 14 Dec 2026 14:19:40 -0500",
-      "selected": true
-    },
-    {
       "title": "Burnout",
       "link": "https://www.mediajobsreport.com/blog/burnout",
       "type": "Blog",
       "category": "Sales",
       "pubDate": "Sun, 13 Dec 2026 08:08:00 -0500",
       "selected": true
-    },
-    {
-      "title": "iHeart Leads Podtrac's November 2026 Podcast Rankings as The Daily Takes Top U.S. Podcast Spot",
-      "link": "https://www.mediajobsreport.com/articles/iheart-leads-podtracs-november-2026-podcast-rankings-as-the-daily-takes-top-u-s-podcast-spot",
-      "type": "News",
-      "category": "Podcasting",
-      "pubDate": "Fri, 11 Dec 2026 13:51:34 -0500",
-      "selected": false
-    },
-    {
-      "title": "IRE Launches $150,000 Investigative Journalism Prize for 2027",
-      "link": "https://www.mediajobsreport.com/articles/ire-launches-150-000-investigative-journalism-prize-for-2027",
-      "type": "News",
-      "category": "Journalism",
-      "pubDate": "Fri, 11 Dec 2026 13:29:55 -0500",
-      "selected": false
-    },
-    {
-      "title": "TelevisaUnivision Names Juan Pablo Newman CEO",
-      "link": "https://www.mediajobsreport.com/articles/televisaunivision-names-juan-pablo-newman-ceo",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Fri, 11 Dec 2026 13:17:18 -0500",
-      "selected": false
     },
     {
       "title": "When Momentum Disappears, Check What You're Carrying",
@@ -166,14 +174,6 @@
       "type": "Event",
       "category": "General Broadcast",
       "pubDate": "Wed, 18 Nov 2026 12:22:14 -0500",
-      "selected": false
-    },
-    {
-      "title": "The Truth About Confidence: The Loudest Voice Isn't the Most Secure",
-      "link": "https://www.mediajobsreport.com/blog/the-truth-about-confidence-the-loudest-voice-isnt-the-most-secure",
-      "type": "Blog",
-      "category": "",
-      "pubDate": "Wed, 18 Nov 2026 12:00:00 -0500",
       "selected": false
     },
     {
