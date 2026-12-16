@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "title": "NAB Blasts FIFA World Cup Streaming Deal With Netflix, Warns Millions Could Lose Access",
+      "link": "https://www.mediajobsreport.com/articles/nab-blasts-fifa-world-cup-streaming-deal-with-netflix-warns-millions-could-lose-access",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Wed, 16 Dec 2026 16:13:34 -0500",
+      "selected": false
+    },
+    {
+      "title": "NPR and TED Name Dan Harris, Emily Kwong TED Radio Hour Co-Hosts",
+      "link": "https://www.mediajobsreport.com/articles/npr-and-ted-name-dan-harris-emily-kwong-ted-radio-hour-co-hosts",
+      "type": "News",
+      "category": "Public Media",
+      "pubDate": "Wed, 16 Dec 2026 15:10:34 -0500",
+      "selected": false
+    },
+    {
+      "title": "Audacy Launches The Score Network Across the Midwest",
+      "link": "https://www.mediajobsreport.com/articles/audacy-launches-the-score-network-across-the-midwest",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Wed, 16 Dec 2026 14:39:31 -0500",
+      "selected": false
+    },
+    {
+      "title": "The New York Times Names Jillian Rayfield Editor of The Morning",
+      "link": "https://www.mediajobsreport.com/articles/the-new-york-times-names-jillian-rayfield-editor-of-the-morning",
+      "type": "News",
+      "category": "Journalism",
+      "pubDate": "Wed, 16 Dec 2026 14:26:38 -0500",
+      "selected": false
+    },
+    {
+      "title": "Triton Digital and Amazon Ads Expand Podcast Brand Safety",
+      "link": "https://www.mediajobsreport.com/articles/triton-digital-and-amazon-ads-expand-podcast-brand-safety",
+      "type": "News",
+      "category": "Podcasting",
+      "pubDate": "Wed, 16 Dec 2026 14:16:36 -0500",
+      "selected": false
+    },
+    {
+      "title": "Missouri Journalism Student Chioma Obianinwa Wins AFPC Scholarship",
+      "link": "https://www.mediajobsreport.com/articles/missouri-journalism-student-chioma-obianinwa-wins-afpc-scholarship",
+      "type": "News",
+      "category": "Education",
+      "pubDate": "Wed, 16 Dec 2026 14:01:29 -0500",
+      "selected": false
+    },
+    {
+      "title": "Thank You for Staying: What Radio Can Do About Burnout",
+      "link": "https://www.mediajobsreport.com/blog/thank-you-for-staying-what-radio-can-do-about-burnout",
+      "type": "Blog",
+      "category": "Management",
+      "pubDate": "Wed, 16 Dec 2026 10:07:00 -0500",
+      "selected": false
+    },
+    {
       "title": "20 Surprising Christmas Facts You Probably Didn't Know",
       "link": "https://www.mediajobsreport.com/blog/20-surprising-christmas-facts-you-probably-didnt-know",
       "type": "Blog",
@@ -33,54 +89,6 @@
       "selected": true
     },
     {
-      "title": "Sinclair Names Todd Ricke GM of San Antonio TV Stations",
-      "link": "https://www.mediajobsreport.com/articles/sinclair-names-todd-ricke-gm-of-san-antonio-tv-stations",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Tue, 15 Dec 2026 15:04:36 -0500",
-      "selected": true
-    },
-    {
-      "title": "WKML Raises Record $220,528 for St. Jude in 40th Annual Radiothon",
-      "link": "https://www.mediajobsreport.com/articles/wkml-raises-record-220-528-for-st-jude-in-40th-annual-radiothon",
-      "type": "News",
-      "category": "Community Service",
-      "pubDate": "Tue, 15 Dec 2026 15:02:13 -0500",
-      "selected": true
-    },
-    {
-      "title": "Queen Latifah to Host 2027 American Music Awards on CBS",
-      "link": "https://www.mediajobsreport.com/articles/queen-latifah-to-host-2027-american-music-awards-on-cbs",
-      "type": "News",
-      "category": "Awards",
-      "pubDate": "Tue, 15 Dec 2026 14:52:07 -0500",
-      "selected": true
-    },
-    {
-      "title": "LMA Opens Applications for Chicago Journalism Sustainability Accelerator",
-      "link": "https://www.mediajobsreport.com/articles/lma-opens-applications-for-chicago-journalism-sustainability-accelerator",
-      "type": "News",
-      "category": "Journalism",
-      "pubDate": "Mon, 14 Dec 2026 15:59:37 -0500",
-      "selected": false
-    },
-    {
-      "title": "104.1 KRBE Raises $145,324 for Texas Children’s Through Fifth Annual Houston’s Little Heroes Fundraiser",
-      "link": "https://www.mediajobsreport.com/articles/104-1-krbe-raises-145-324-for-texas-childrens-through-fifth-annual-houstons-little-heroes-fundraiser",
-      "type": "News",
-      "category": "Community Service",
-      "pubDate": "Mon, 14 Dec 2026 15:42:20 -0500",
-      "selected": false
-    },
-    {
-      "title": "Broadcast Electronics Names Charles Sotto Western Regional Sales Manager",
-      "link": "https://www.mediajobsreport.com/articles/broadcast-electronics-names-charles-sotto-western-regional-sales-manager",
-      "type": "News",
-      "category": "Technical",
-      "pubDate": "Mon, 14 Dec 2026 15:32:52 -0500",
-      "selected": false
-    },
-    {
       "title": "Burnout",
       "link": "https://www.mediajobsreport.com/blog/burnout",
       "type": "Blog",
@@ -92,7 +100,7 @@
       "title": "When Momentum Disappears, Check What You're Carrying",
       "link": "https://www.mediajobsreport.com/blog/when-momentum-disappears-check-what-youre-carrying",
       "type": "Blog",
-      "category": "",
+      "category": "Management",
       "pubDate": "Wed, 09 Dec 2026 12:00:00 -0500",
       "selected": false
     },
@@ -124,7 +132,7 @@
       "title": "On the Job or Out of One, You Still Get to Decide",
       "link": "https://www.mediajobsreport.com/blog/on-the-job-or-out-of-one-you-still-get-to-decide",
       "type": "Blog",
-      "category": "",
+      "category": "Management",
       "pubDate": "Wed, 02 Dec 2026 12:00:00 -0500",
       "selected": false
     },
@@ -150,14 +158,6 @@
       "type": "Blog",
       "category": "",
       "pubDate": "Wed, 25 Nov 2026 12:00:00 -0500",
-      "selected": false
-    },
-    {
-      "title": "Radio Leadership: The Power of Appreciation and Encouragement",
-      "link": "https://www.mediajobsreport.com/blog/radio-leadership-the-power-of-appreciation-and-encouragement",
-      "type": "Blog",
-      "category": "Management",
-      "pubDate": "Fri, 20 Nov 2026 12:00:00 -0500",
       "selected": false
     },
     {
