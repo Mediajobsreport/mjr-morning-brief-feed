@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Wed, 16 Dec 2026 16:13:34 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NPR and TED Name Dan Harris, Emily Kwong TED Radio Hour Co-Hosts",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Public Media",
       "pubDate": "Wed, 16 Dec 2026 15:10:34 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Audacy Launches The Score Network Across the Midwest",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Wed, 16 Dec 2026 14:39:31 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "The New York Times Names Jillian Rayfield Editor of The Morning",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Wed, 16 Dec 2026 14:26:38 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Triton Digital and Amazon Ads Expand Podcast Brand Safety",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Wed, 16 Dec 2026 14:16:36 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Missouri Journalism Student Chioma Obianinwa Wins AFPC Scholarship",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Education",
       "pubDate": "Wed, 16 Dec 2026 14:01:29 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Thank You for Staying: What Radio Can Do About Burnout",
@@ -54,7 +54,7 @@
       "type": "Blog",
       "category": "Management",
       "pubDate": "Wed, 16 Dec 2026 10:07:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "20 Surprising Christmas Facts You Probably Didn't Know",
@@ -62,7 +62,7 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 15 Dec 2026 16:45:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "BIG 98.1 Raises $260,478 for CHOP in 25th Annual Radiothon",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Tue, 15 Dec 2026 16:26:48 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Charter Q4 and Full-Year 2026 Earnings Webcast Set for January 29",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Financial",
       "pubDate": "Tue, 15 Dec 2026 15:28:51 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Quu Promotes Ben Husmann to VP of Product",
@@ -86,7 +86,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Tue, 15 Dec 2026 15:11:47 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Burnout",
