@@ -1,42 +1,47 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/blog/thank-you-for-staying-what-radio-can-do-about-burnout",
-    "https://www.mediajobsreport.com/articles/nab-blasts-fifa-world-cup-streaming-deal-with-netflix-warns-millions-could-lose-access",
-    "https://www.mediajobsreport.com/articles/audacy-launches-the-score-network-across-the-midwest",
-    "https://www.mediajobsreport.com/articles/the-new-york-times-names-jillian-rayfield-editor-of-the-morning",
-    "https://www.mediajobsreport.com/articles/npr-and-ted-name-dan-harris-emily-kwong-ted-radio-hour-co-hosts",
-    "https://www.mediajobsreport.com/articles/triton-digital-and-amazon-ads-expand-podcast-brand-safety",
-    "https://www.mediajobsreport.com/articles/missouri-journalism-student-chioma-obianinwa-wins-afpc-scholarship"
+    "https://www.mediajobsreport.com/articles/fcc-moves-to-modernize-local-radio-and-tv-ownership-rules-drawing-praise-from-nab",
+    "https://www.mediajobsreport.com/articles/gray-media-and-sinclair-announce-television-station-swap-across-six-markets",
+    "https://www.mediajobsreport.com/articles/nearly-70-of-americans-turn-to-streaming-first-for-entertainment-ssrs-finds",
+    "https://www.mediajobsreport.com/articles/ks95-for-kids-radiothon-raises-record-2-42-million-for-childrens-health-care",
+    "https://www.mediajobsreport.com/articles/independent-creators-dominate-2026-canadian-podcast-awards",
+    "https://www.mediajobsreport.com/articles/radio-coach-todd-stach-relocates-ai-todd-coaching-tool-to-beyond615-com",
+    "https://www.mediajobsreport.com/articles/gray-media-names-jennifer-hansen-gm-of-birmingham-tv-stations",
+    "https://www.mediajobsreport.com/blog/the-radio-sales-tip-jar"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/blog/thank-you-for-staying-what-radio-can-do-about-burnout"
+      "link": "https://www.mediajobsreport.com/articles/fcc-moves-to-modernize-local-radio-and-tv-ownership-rules-drawing-praise-from-nab"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nab-blasts-fifa-world-cup-streaming-deal-with-netflix-warns-millions-could-lose-access"
+      "link": "https://www.mediajobsreport.com/articles/gray-media-and-sinclair-announce-television-station-swap-across-six-markets"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/audacy-launches-the-score-network-across-the-midwest"
+      "link": "https://www.mediajobsreport.com/articles/nearly-70-of-americans-turn-to-streaming-first-for-entertainment-ssrs-finds"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/the-new-york-times-names-jillian-rayfield-editor-of-the-morning"
+      "link": "https://www.mediajobsreport.com/articles/ks95-for-kids-radiothon-raises-record-2-42-million-for-childrens-health-care"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/npr-and-ted-name-dan-harris-emily-kwong-ted-radio-hour-co-hosts"
+      "link": "https://www.mediajobsreport.com/articles/independent-creators-dominate-2026-canadian-podcast-awards"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/triton-digital-and-amazon-ads-expand-podcast-brand-safety"
+      "link": "https://www.mediajobsreport.com/articles/radio-coach-todd-stach-relocates-ai-todd-coaching-tool-to-beyond615-com"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/missouri-journalism-student-chioma-obianinwa-wins-afpc-scholarship"
+      "link": "https://www.mediajobsreport.com/articles/gray-media-names-jennifer-hansen-gm-of-birmingham-tv-stations"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/blog/the-radio-sales-tip-jar"
     }
   ]
 }

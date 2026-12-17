@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Thu, 17 Dec 2026 15:02:56 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Radio Coach Todd Stach Relocates AI TODD Coaching Tool to Beyond615.com",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Thu, 17 Dec 2026 14:57:31 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Gray Media and Sinclair Announce Television Station Swap Across Six Markets",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Thu, 17 Dec 2026 14:42:44 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "ABC and iHeartMedia Reveal Star-Studded Lineup for 2026 Jingle Ball Holiday Special",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Thu, 17 Dec 2026 14:21:05 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "FCC Moves to Modernize Local Radio and TV Ownership Rules, Drawing Praise From NAB",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "FCC",
       "pubDate": "Thu, 17 Dec 2026 14:11:42 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Nearly 70% of Americans Turn to Streaming First for Entertainment, SSRS Finds",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Thu, 17 Dec 2026 14:01:48 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Gray Media Names Jennifer Hansen GM of Birmingham TV Stations",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Thu, 17 Dec 2026 13:50:31 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "The Radio Sales Tip Jar",
@@ -70,7 +70,7 @@
       "type": "Blog",
       "category": "Sales",
       "pubDate": "Thu, 17 Dec 2026 12:41:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NAB Blasts FIFA World Cup Streaming Deal With Netflix, Warns Millions Could Lose Access",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Wed, 16 Dec 2026 16:13:34 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Thank You for Staying: What Radio Can Do About Burnout",
@@ -86,7 +86,7 @@
       "type": "Blog",
       "category": "Management",
       "pubDate": "Wed, 16 Dec 2026 10:07:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "20 Surprising Christmas Facts You Probably Didn't Know",
