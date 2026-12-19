@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sat, 19 Dec 2026 10:47:38 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Kicks 99 Christmas Wish Provides Holiday Assistance to Five Augusta-Area Families",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Sat, 19 Dec 2026 10:44:58 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Tim Leary to Guest Host Country Top 40",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Sat, 19 Dec 2026 10:33:22 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Celine Dion Returns to Prime Video With Celine Dion: I Will Go On",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Sat, 19 Dec 2026 10:23:17 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Hope Media Group Promotes Joey Kovacik and Rob Anthony",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Sat, 19 Dec 2026 10:06:49 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Nexstar Names Quinn Pacini Vice President and General Manager of Lansing Television Operations",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sat, 19 Dec 2026 10:03:50 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "KS95 for Kids Radiothon Raises Record $2.42 Million for Children's Health Care",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Thu, 17 Dec 2026 15:02:56 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Radio Coach Todd Stach Relocates AI TODD Coaching Tool to Beyond615.com",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Thu, 17 Dec 2026 14:57:31 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Gray Media and Sinclair Announce Television Station Swap Across Six Markets",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Thu, 17 Dec 2026 14:42:44 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "The Radio Sales Tip Jar",
@@ -78,7 +78,7 @@
       "type": "Blog",
       "category": "Sales",
       "pubDate": "Thu, 17 Dec 2026 12:41:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Thank You for Staying: What Radio Can Do About Burnout",
