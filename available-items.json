@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "TEGNA Expands John Treviño’s Role to Oversee Columbus and Cleveland Television Operations",
+      "link": "https://www.mediajobsreport.com/articles/tegna-expands-john-trevi%C3%B1os-role-to-oversee-columbus-and-cleveland-television-operations",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Sat, 19 Dec 2026 10:47:38 -0500",
+      "selected": false
+    },
+    {
+      "title": "Kicks 99 Christmas Wish Provides Holiday Assistance to Five Augusta-Area Families",
+      "link": "https://www.mediajobsreport.com/articles/kicks-99-christmas-wish-provides-holiday-assistance-to-five-augusta-area-families",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Sat, 19 Dec 2026 10:44:58 -0500",
+      "selected": false
+    },
+    {
+      "title": "Tim Leary to Guest Host Country Top 40",
+      "link": "https://www.mediajobsreport.com/articles/tim-leary-to-guest-host-country-top-40",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Sat, 19 Dec 2026 10:33:22 -0500",
+      "selected": false
+    },
+    {
+      "title": "Celine Dion Returns to Prime Video With Celine Dion: I Will Go On",
+      "link": "https://www.mediajobsreport.com/articles/celine-dion-returns-to-prime-video-with-celine-dion-i-will-go-on",
+      "type": "News",
+      "category": "Digital",
+      "pubDate": "Sat, 19 Dec 2026 10:23:17 -0500",
+      "selected": false
+    },
+    {
+      "title": "Hope Media Group Promotes Joey Kovacik and Rob Anthony",
+      "link": "https://www.mediajobsreport.com/articles/hope-media-group-promotes-joey-kovacik-and-rob-anthony",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Sat, 19 Dec 2026 10:06:49 -0500",
+      "selected": false
+    },
+    {
+      "title": "Nexstar Names Quinn Pacini Vice President and General Manager of Lansing Television Operations",
+      "link": "https://www.mediajobsreport.com/articles/nexstar-names-quinn-pacini-vice-president-and-general-manager-of-lansing-television-operations",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Sat, 19 Dec 2026 10:03:50 -0500",
+      "selected": false
+    },
+    {
       "title": "KS95 for Kids Radiothon Raises Record $2.42 Million for Children's Health Care",
       "link": "https://www.mediajobsreport.com/articles/ks95-for-kids-radiothon-raises-record-2-42-million-for-childrens-health-care",
       "type": "News",
@@ -25,60 +73,12 @@
       "selected": true
     },
     {
-      "title": "ABC and iHeartMedia Reveal Star-Studded Lineup for 2026 Jingle Ball Holiday Special",
-      "link": "https://www.mediajobsreport.com/articles/abc-and-iheartmedia-reveal-star-studded-lineup-for-2026-jingle-ball-holiday-special",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Thu, 17 Dec 2026 14:33:02 -0500",
-      "selected": false
-    },
-    {
-      "title": "Independent Creators Dominate 2026 Canadian Podcast Awards",
-      "link": "https://www.mediajobsreport.com/articles/independent-creators-dominate-2026-canadian-podcast-awards",
-      "type": "News",
-      "category": "Podcasting",
-      "pubDate": "Thu, 17 Dec 2026 14:21:05 -0500",
-      "selected": true
-    },
-    {
-      "title": "FCC Moves to Modernize Local Radio and TV Ownership Rules, Drawing Praise From NAB",
-      "link": "https://www.mediajobsreport.com/articles/fcc-moves-to-modernize-local-radio-and-tv-ownership-rules-drawing-praise-from-nab",
-      "type": "News",
-      "category": "FCC",
-      "pubDate": "Thu, 17 Dec 2026 14:11:42 -0500",
-      "selected": true
-    },
-    {
-      "title": "Nearly 70% of Americans Turn to Streaming First for Entertainment, SSRS Finds",
-      "link": "https://www.mediajobsreport.com/articles/nearly-70-of-americans-turn-to-streaming-first-for-entertainment-ssrs-finds",
-      "type": "News",
-      "category": "Research",
-      "pubDate": "Thu, 17 Dec 2026 14:01:48 -0500",
-      "selected": true
-    },
-    {
-      "title": "Gray Media Names Jennifer Hansen GM of Birmingham TV Stations",
-      "link": "https://www.mediajobsreport.com/articles/gray-media-names-jennifer-hansen-gm-of-birmingham-tv-stations",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Thu, 17 Dec 2026 13:50:31 -0500",
-      "selected": true
-    },
-    {
       "title": "The Radio Sales Tip Jar",
       "link": "https://www.mediajobsreport.com/blog/the-radio-sales-tip-jar",
       "type": "Blog",
       "category": "Sales",
       "pubDate": "Thu, 17 Dec 2026 12:41:00 -0500",
       "selected": true
-    },
-    {
-      "title": "NAB Blasts FIFA World Cup Streaming Deal With Netflix, Warns Millions Could Lose Access",
-      "link": "https://www.mediajobsreport.com/articles/nab-blasts-fifa-world-cup-streaming-deal-with-netflix-warns-millions-could-lose-access",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Wed, 16 Dec 2026 16:13:34 -0500",
-      "selected": false
     },
     {
       "title": "Thank You for Staying: What Radio Can Do About Burnout",
