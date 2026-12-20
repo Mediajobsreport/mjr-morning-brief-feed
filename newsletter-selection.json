@@ -1,17 +1,26 @@
 {
   "selected": [
+    "https://www.mediajobsreport.com/articles/comrex-issues-urgent-security-alert-following-malware-attack-on-broadcast-audio-codecs",
     "https://www.mediajobsreport.com/articles/tegna-expands-john-trevi%C3%B1os-role-to-oversee-columbus-and-cleveland-television-operations",
+    "https://www.mediajobsreport.com/articles/kicks-99-christmas-wish-provides-holiday-assistance-to-five-augusta-area-families",
     "https://www.mediajobsreport.com/articles/tim-leary-to-guest-host-country-top-40",
     "https://www.mediajobsreport.com/articles/celine-dion-returns-to-prime-video-with-celine-dion-i-will-go-on",
     "https://www.mediajobsreport.com/articles/hope-media-group-promotes-joey-kovacik-and-rob-anthony",
-    "https://www.mediajobsreport.com/articles/nexstar-names-quinn-pacini-vice-president-and-general-manager-of-lansing-television-operations",
-    "https://www.mediajobsreport.com/articles/kicks-99-christmas-wish-provides-holiday-assistance-to-five-augusta-area-families"
+    "https://www.mediajobsreport.com/articles/nexstar-names-quinn-pacini-vice-president-and-general-manager-of-lansing-television-operations"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/comrex-issues-urgent-security-alert-following-malware-attack-on-broadcast-audio-codecs"
+    },
+    {
+      "kind": "story",
       "link": "https://www.mediajobsreport.com/articles/tegna-expands-john-trevi%C3%B1os-role-to-oversee-columbus-and-cleveland-television-operations"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/kicks-99-christmas-wish-provides-holiday-assistance-to-five-augusta-area-families"
     },
     {
       "kind": "story",
@@ -28,10 +37,6 @@
     {
       "kind": "story",
       "link": "https://www.mediajobsreport.com/articles/nexstar-names-quinn-pacini-vice-president-and-general-manager-of-lansing-television-operations"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/kicks-99-christmas-wish-provides-holiday-assistance-to-five-augusta-area-families"
     }
   ]
 }
