@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "Comrex Issues Urgent Security Alert Following Malware Attack on Broadcast Audio Codecs",
+      "link": "https://www.mediajobsreport.com/articles/comrex-issues-urgent-security-alert-following-malware-attack-on-broadcast-audio-codecs",
+      "type": "News",
+      "category": "Technical",
+      "pubDate": "Sat, 19 Dec 2026 20:02:05 -0500",
+      "selected": false
+    },
+    {
       "title": "TEGNA Expands John Treviño’s Role to Oversee Columbus and Cleveland Television Operations",
       "link": "https://www.mediajobsreport.com/articles/tegna-expands-john-trevi%C3%B1os-role-to-oversee-columbus-and-cleveland-television-operations",
       "type": "News",
@@ -62,14 +70,6 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Thu, 17 Dec 2026 14:57:31 -0500",
-      "selected": false
-    },
-    {
-      "title": "Gray Media and Sinclair Announce Television Station Swap Across Six Markets",
-      "link": "https://www.mediajobsreport.com/articles/gray-media-and-sinclair-announce-television-station-swap-across-six-markets",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Thu, 17 Dec 2026 14:42:44 -0500",
       "selected": false
     },
     {
