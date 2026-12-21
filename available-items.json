@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Financial",
       "pubDate": "Mon, 21 Dec 2026 14:23:04 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "NAB Applauds Congressional Passage of Protect College Sports Act",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Mon, 21 Dec 2026 14:09:34 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Wrappin’ With Jack Brings Holiday Hope to Hundreds of San Antonio Families",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Mon, 21 Dec 2026 13:41:14 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "CBS to Air 29th Annual Family Film & TV Awards Hosted by Julie Chen Moonves",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Mon, 21 Dec 2026 13:33:59 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "iHeartRadio Reveals Its Most-Listened-To Podcasts of 2026",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Mon, 21 Dec 2026 13:00:39 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "USA TODAY Movie Meter Returns, Giving Fans a Voice in Choosing Film of the Year",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Journalism",
       "pubDate": "Mon, 21 Dec 2026 12:52:16 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "The 2027 Orange & Blue Film Festival Needs Your Help",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Education",
       "pubDate": "Mon, 21 Dec 2026 10:47:44 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Comrex Issues Urgent Security Alert Following Malware Attack on Broadcast Audio Codecs",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Sat, 19 Dec 2026 20:02:05 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "TEGNA Expands John Treviño’s Role to Oversee Columbus and Cleveland Television Operations",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sat, 19 Dec 2026 10:47:38 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "The Radio Sales Tip Jar",

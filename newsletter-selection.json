@@ -1,42 +1,42 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/comrex-issues-urgent-security-alert-following-malware-attack-on-broadcast-audio-codecs",
-    "https://www.mediajobsreport.com/articles/tegna-expands-john-trevi%C3%B1os-role-to-oversee-columbus-and-cleveland-television-operations",
-    "https://www.mediajobsreport.com/articles/kicks-99-christmas-wish-provides-holiday-assistance-to-five-augusta-area-families",
-    "https://www.mediajobsreport.com/articles/tim-leary-to-guest-host-country-top-40",
-    "https://www.mediajobsreport.com/articles/celine-dion-returns-to-prime-video-with-celine-dion-i-will-go-on",
-    "https://www.mediajobsreport.com/articles/hope-media-group-promotes-joey-kovacik-and-rob-anthony",
-    "https://www.mediajobsreport.com/articles/nexstar-names-quinn-pacini-vice-president-and-general-manager-of-lansing-television-operations"
+    "https://www.mediajobsreport.com/articles/nab-applauds-congressional-passage-of-protect-college-sports-act",
+    "https://www.mediajobsreport.com/articles/major-media-companies-announce-upcoming-2027-financial-events",
+    "https://www.mediajobsreport.com/articles/iheartradio-reveals-its-most-listened-to-podcasts-of-2026",
+    "https://www.mediajobsreport.com/articles/cbs-to-air-29th-annual-family-film-tv-awards-hosted-by-julie-chen-moonves",
+    "https://www.mediajobsreport.com/articles/usa-today-movie-meter-returns-giving-fans-a-voice-in-choosing-film-of-the-year",
+    "https://www.mediajobsreport.com/articles/wrappin-with-jack-brings-holiday-hope-to-hundreds-of-san-antonio-families",
+    "https://www.mediajobsreport.com/articles/the-2027-orange-blue-film-festival-needs-your-help"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/comrex-issues-urgent-security-alert-following-malware-attack-on-broadcast-audio-codecs"
+      "link": "https://www.mediajobsreport.com/articles/nab-applauds-congressional-passage-of-protect-college-sports-act"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/tegna-expands-john-trevi%C3%B1os-role-to-oversee-columbus-and-cleveland-television-operations"
+      "link": "https://www.mediajobsreport.com/articles/major-media-companies-announce-upcoming-2027-financial-events"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/kicks-99-christmas-wish-provides-holiday-assistance-to-five-augusta-area-families"
+      "link": "https://www.mediajobsreport.com/articles/iheartradio-reveals-its-most-listened-to-podcasts-of-2026"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/tim-leary-to-guest-host-country-top-40"
+      "link": "https://www.mediajobsreport.com/articles/cbs-to-air-29th-annual-family-film-tv-awards-hosted-by-julie-chen-moonves"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/celine-dion-returns-to-prime-video-with-celine-dion-i-will-go-on"
+      "link": "https://www.mediajobsreport.com/articles/usa-today-movie-meter-returns-giving-fans-a-voice-in-choosing-film-of-the-year"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/hope-media-group-promotes-joey-kovacik-and-rob-anthony"
+      "link": "https://www.mediajobsreport.com/articles/wrappin-with-jack-brings-holiday-hope-to-hundreds-of-san-antonio-families"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nexstar-names-quinn-pacini-vice-president-and-general-manager-of-lansing-television-operations"
+      "link": "https://www.mediajobsreport.com/articles/the-2027-orange-blue-film-festival-needs-your-help"
     }
   ]
 }
