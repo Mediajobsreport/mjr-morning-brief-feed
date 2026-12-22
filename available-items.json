@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "title": "Stingray Expands LG Radio+ With More Music, Radio Stations and Podcasts",
+      "link": "https://www.mediajobsreport.com/articles/stingray-expands-lg-radio-with-more-music-radio-stations-and-podcasts",
+      "type": "News",
+      "category": "Digital",
+      "pubDate": "Tue, 22 Dec 2026 17:37:18 -0500",
+      "selected": false
+    },
+    {
+      "title": "iHeartMedia Partners With USA Curling to Promote 2027 National Championships",
+      "link": "https://www.mediajobsreport.com/articles/iheartmedia-partners-with-usa-curling-to-promote-2027-national-championships",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Tue, 22 Dec 2026 17:33:14 -0500",
+      "selected": false
+    },
+    {
+      "title": "Blackmagic Design Releases Camera and ATEM Switcher Updates",
+      "link": "https://www.mediajobsreport.com/articles/blackmagic-design-releases-camera-and-atem-switcher-updates",
+      "type": "News",
+      "category": "Technical",
+      "pubDate": "Tue, 22 Dec 2026 17:22:23 -0500",
+      "selected": false
+    },
+    {
+      "title": "Heidi & Frank Show Raises Record $1.4 Million for St. Jude",
+      "link": "https://www.mediajobsreport.com/articles/heidi-frank-show-raises-record-1-4-million-for-st-jude",
+      "type": "News",
+      "category": "Community Service",
+      "pubDate": "Tue, 22 Dec 2026 17:08:27 -0500",
+      "selected": false
+    },
+    {
       "title": "FCC Considers Rule Change to Give FM Broadcasters More Tower Location Options",
       "link": "https://www.mediajobsreport.com/articles/fcc-considers-rule-change-to-give-fm-broadcasters-more-tower-location-options",
       "type": "News",
@@ -38,38 +70,6 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Mon, 21 Dec 2026 14:09:34 -0500",
-      "selected": true
-    },
-    {
-      "title": "Wrappin’ With Jack Brings Holiday Hope to Hundreds of San Antonio Families",
-      "link": "https://www.mediajobsreport.com/articles/wrappin-with-jack-brings-holiday-hope-to-hundreds-of-san-antonio-families",
-      "type": "News",
-      "category": "Community Service",
-      "pubDate": "Mon, 21 Dec 2026 13:41:14 -0500",
-      "selected": true
-    },
-    {
-      "title": "CBS to Air 29th Annual Family Film & TV Awards Hosted by Julie Chen Moonves",
-      "link": "https://www.mediajobsreport.com/articles/cbs-to-air-29th-annual-family-film-tv-awards-hosted-by-julie-chen-moonves",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Mon, 21 Dec 2026 13:33:59 -0500",
-      "selected": true
-    },
-    {
-      "title": "iHeartRadio Reveals Its Most-Listened-To Podcasts of 2026",
-      "link": "https://www.mediajobsreport.com/articles/iheartradio-reveals-its-most-listened-to-podcasts-of-2026",
-      "type": "News",
-      "category": "Podcasting",
-      "pubDate": "Mon, 21 Dec 2026 13:00:39 -0500",
-      "selected": true
-    },
-    {
-      "title": "USA TODAY Movie Meter Returns, Giving Fans a Voice in Choosing Film of the Year",
-      "link": "https://www.mediajobsreport.com/articles/usa-today-movie-meter-returns-giving-fans-a-voice-in-choosing-film-of-the-year",
-      "type": "News",
-      "category": "Journalism",
-      "pubDate": "Mon, 21 Dec 2026 12:52:16 -0500",
       "selected": true
     },
     {
