@@ -1,43 +1,48 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/fcc-considers-rule-change-to-give-fm-broadcasters-more-tower-location-options",
-    "https://www.mediajobsreport.com/articles/gray-media-announces-retirement-of-five-veteran-general-managers",
-    "https://www.mediajobsreport.com/articles/heidi-frank-show-raises-record-1-4-million-for-st-jude",
-    "https://www.mediajobsreport.com/articles/georgia-association-of-broadcasters-announces-2027-hall-of-fame-class",
-    "https://www.mediajobsreport.com/articles/stingray-expands-lg-radio-with-more-music-radio-stations-and-podcasts",
-    "https://www.mediajobsreport.com/articles/blackmagic-design-releases-camera-and-atem-switcher-updates",
-    "https://www.mediajobsreport.com/articles/iheartmedia-partners-with-usa-curling-to-promote-2027-national-championships",
+    "https://www.mediajobsreport.com/articles/boises-newstalk-kboi-collects-more-than-23-000-toys-and-44-000-for-toys-for-tots",
+    "https://www.mediajobsreport.com/articles/national-cinemedia-and-iheartmedia-bring-music-stars-to-movie-theaters-nationwide",
+    "https://www.mediajobsreport.com/articles/milwaukees-105-7-the-fan-raises-over-100-000-in-20th-annual-toy-drive",
+    "https://www.mediajobsreport.com/articles/broadcast-tv-gains-ad-supported-viewing-share-in-q3-2026",
+    "https://www.mediajobsreport.com/articles/philadelphias-92-5-xtu-raises-352-750-for-st-jude",
+    "https://www.mediajobsreport.com/articles/triton-digital-expands-omny-studio-video-podcast-distribution-to-spotify",
+    "https://www.mediajobsreport.com/articles/connoisseur-medias-chicago-stations-celebrate-record-toys-for-tots-drive",
+    "https://www.mediajobsreport.com/articles/nbc-5-dfw-expands-lone-star-nye-2027-broadcast-to-houston",
     "https://www.mediajobsreport.com/blog/a-christmas-message-to-radio"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/fcc-considers-rule-change-to-give-fm-broadcasters-more-tower-location-options"
+      "link": "https://www.mediajobsreport.com/articles/boises-newstalk-kboi-collects-more-than-23-000-toys-and-44-000-for-toys-for-tots"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/gray-media-announces-retirement-of-five-veteran-general-managers"
+      "link": "https://www.mediajobsreport.com/articles/national-cinemedia-and-iheartmedia-bring-music-stars-to-movie-theaters-nationwide"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/heidi-frank-show-raises-record-1-4-million-for-st-jude"
+      "link": "https://www.mediajobsreport.com/articles/milwaukees-105-7-the-fan-raises-over-100-000-in-20th-annual-toy-drive"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/georgia-association-of-broadcasters-announces-2027-hall-of-fame-class"
+      "link": "https://www.mediajobsreport.com/articles/broadcast-tv-gains-ad-supported-viewing-share-in-q3-2026"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/stingray-expands-lg-radio-with-more-music-radio-stations-and-podcasts"
+      "link": "https://www.mediajobsreport.com/articles/philadelphias-92-5-xtu-raises-352-750-for-st-jude"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/blackmagic-design-releases-camera-and-atem-switcher-updates"
+      "link": "https://www.mediajobsreport.com/articles/triton-digital-expands-omny-studio-video-podcast-distribution-to-spotify"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/iheartmedia-partners-with-usa-curling-to-promote-2027-national-championships"
+      "link": "https://www.mediajobsreport.com/articles/connoisseur-medias-chicago-stations-celebrate-record-toys-for-tots-drive"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/nbc-5-dfw-expands-lone-star-nye-2027-broadcast-to-houston"
     },
     {
       "kind": "story",
