@@ -1,42 +1,47 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/nab-applauds-congressional-passage-of-protect-college-sports-act",
-    "https://www.mediajobsreport.com/articles/major-media-companies-announce-upcoming-2027-financial-events",
-    "https://www.mediajobsreport.com/articles/iheartradio-reveals-its-most-listened-to-podcasts-of-2026",
-    "https://www.mediajobsreport.com/articles/cbs-to-air-29th-annual-family-film-tv-awards-hosted-by-julie-chen-moonves",
-    "https://www.mediajobsreport.com/articles/usa-today-movie-meter-returns-giving-fans-a-voice-in-choosing-film-of-the-year",
-    "https://www.mediajobsreport.com/articles/wrappin-with-jack-brings-holiday-hope-to-hundreds-of-san-antonio-families",
-    "https://www.mediajobsreport.com/articles/the-2027-orange-blue-film-festival-needs-your-help"
+    "https://www.mediajobsreport.com/articles/fcc-considers-rule-change-to-give-fm-broadcasters-more-tower-location-options",
+    "https://www.mediajobsreport.com/articles/gray-media-announces-retirement-of-five-veteran-general-managers",
+    "https://www.mediajobsreport.com/articles/heidi-frank-show-raises-record-1-4-million-for-st-jude",
+    "https://www.mediajobsreport.com/articles/georgia-association-of-broadcasters-announces-2027-hall-of-fame-class",
+    "https://www.mediajobsreport.com/articles/stingray-expands-lg-radio-with-more-music-radio-stations-and-podcasts",
+    "https://www.mediajobsreport.com/articles/blackmagic-design-releases-camera-and-atem-switcher-updates",
+    "https://www.mediajobsreport.com/articles/iheartmedia-partners-with-usa-curling-to-promote-2027-national-championships",
+    "https://www.mediajobsreport.com/blog/a-christmas-message-to-radio"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/nab-applauds-congressional-passage-of-protect-college-sports-act"
+      "link": "https://www.mediajobsreport.com/articles/fcc-considers-rule-change-to-give-fm-broadcasters-more-tower-location-options"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/major-media-companies-announce-upcoming-2027-financial-events"
+      "link": "https://www.mediajobsreport.com/articles/gray-media-announces-retirement-of-five-veteran-general-managers"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/iheartradio-reveals-its-most-listened-to-podcasts-of-2026"
+      "link": "https://www.mediajobsreport.com/articles/heidi-frank-show-raises-record-1-4-million-for-st-jude"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/cbs-to-air-29th-annual-family-film-tv-awards-hosted-by-julie-chen-moonves"
+      "link": "https://www.mediajobsreport.com/articles/georgia-association-of-broadcasters-announces-2027-hall-of-fame-class"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/usa-today-movie-meter-returns-giving-fans-a-voice-in-choosing-film-of-the-year"
+      "link": "https://www.mediajobsreport.com/articles/stingray-expands-lg-radio-with-more-music-radio-stations-and-podcasts"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/wrappin-with-jack-brings-holiday-hope-to-hundreds-of-san-antonio-families"
+      "link": "https://www.mediajobsreport.com/articles/blackmagic-design-releases-camera-and-atem-switcher-updates"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/the-2027-orange-blue-film-festival-needs-your-help"
+      "link": "https://www.mediajobsreport.com/articles/iheartmedia-partners-with-usa-curling-to-promote-2027-national-championships"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/blog/a-christmas-message-to-radio"
     }
   ]
 }

@@ -6,7 +6,7 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 22 Dec 2026 19:45:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Stingray Expands LG Radio+ With More Music, Radio Stations and Podcasts",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Tue, 22 Dec 2026 17:37:18 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "iHeartMedia Partners With USA Curling to Promote 2027 National Championships",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Tue, 22 Dec 2026 17:33:14 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Blackmagic Design Releases Camera and ATEM Switcher Updates",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Tue, 22 Dec 2026 17:22:23 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Heidi & Frank Show Raises Record $1.4 Million for St. Jude",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Community Service",
       "pubDate": "Tue, 22 Dec 2026 17:08:27 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "FCC Considers Rule Change to Give FM Broadcasters More Tower Location Options",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "FCC",
       "pubDate": "Tue, 22 Dec 2026 13:32:02 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Georgia Association of Broadcasters Announces 2027 Hall of Fame Class",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Awards",
       "pubDate": "Tue, 22 Dec 2026 12:56:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Gray Media Announces Retirement of Five Veteran General Managers",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Tue, 22 Dec 2026 12:43:22 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Major Media Companies Announce Upcoming 2027 Financial Events",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Financial",
       "pubDate": "Mon, 21 Dec 2026 14:23:04 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "NAB Applauds Congressional Passage of Protect College Sports Act",
@@ -78,7 +78,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Mon, 21 Dec 2026 14:09:34 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "The Radio Sales Tip Jar",
