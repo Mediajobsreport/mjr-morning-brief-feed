@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "A Christmas Message to Radio",
+      "link": "https://www.mediajobsreport.com/blog/a-christmas-message-to-radio",
+      "type": "Blog",
+      "category": "Programming",
+      "pubDate": "Tue, 22 Dec 2026 19:45:00 -0500",
+      "selected": false
+    },
+    {
       "title": "Stingray Expands LG Radio+ With More Music, Radio Stations and Podcasts",
       "link": "https://www.mediajobsreport.com/articles/stingray-expands-lg-radio-with-more-music-radio-stations-and-podcasts",
       "type": "News",
@@ -150,14 +158,6 @@
       "type": "Blog",
       "category": "Programming",
       "pubDate": "Tue, 01 Dec 2026 19:00:00 -0500",
-      "selected": false
-    },
-    {
-      "title": "Don’t Chase After Your Customers",
-      "link": "https://www.mediajobsreport.com/blog/dont-chase-after-your-customers",
-      "type": "Blog",
-      "category": "Sales",
-      "pubDate": "Sun, 29 Nov 2026 06:58:00 -0500",
       "selected": false
     },
     {
