@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "Merry Christmas from Media Jobs Report!",
+      "link": "https://www.mediajobsreport.com/articles/merry-christmas-from-media-jobs-report",
+      "type": "News",
+      "category": "Announcements",
+      "pubDate": "Thu, 24 Dec 2026 16:23:42 -0500",
+      "selected": false
+    },
+    {
       "title": "Boise’s NewsTalk KBOI Collects More Than 23,000 Toys and $44,000 for Toys for Tots",
       "link": "https://www.mediajobsreport.com/articles/boises-newstalk-kboi-collects-more-than-23-000-toys-and-44-000-for-toys-for-tots",
       "type": "News",
@@ -79,14 +87,6 @@
       "category": "Programming",
       "pubDate": "Tue, 22 Dec 2026 19:45:00 -0500",
       "selected": true
-    },
-    {
-      "title": "Stingray Expands LG Radio+ With More Music, Radio Stations and Podcasts",
-      "link": "https://www.mediajobsreport.com/articles/stingray-expands-lg-radio-with-more-music-radio-stations-and-podcasts",
-      "type": "News",
-      "category": "Digital",
-      "pubDate": "Tue, 22 Dec 2026 17:37:18 -0500",
-      "selected": false
     },
     {
       "title": "The Radio Sales Tip Jar",
