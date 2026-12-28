@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "FCC Releases Final Upper C-Band Transition Costs",
+      "link": "https://www.mediajobsreport.com/articles/fcc-releases-final-upper-c-band-transition-costs",
+      "type": "News",
+      "category": "",
+      "pubDate": "Mon, 28 Dec 2026 12:15:00 -0500",
+      "selected": false
+    },
+    {
+      "title": "WOMT Radio Concludes Yearlong Celebration of 100 Years on the Air",
+      "link": "https://www.mediajobsreport.com/articles/womt-radio-concludes-yearlong-celebration-of-100-years-on-the-air",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Mon, 28 Dec 2026 11:34:38 -0500",
+      "selected": false
+    },
+    {
+      "title": "CBS and SiriusXM Partner for Nashville’s Big New Year’s Eve Celebration",
+      "link": "https://www.mediajobsreport.com/articles/cbs-and-siriusxm-partner-for-nashvilles-big-new-years-eve-celebration",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Mon, 28 Dec 2026 11:26:57 -0500",
+      "selected": false
+    },
+    {
       "title": "Al Roker and Hoda Kotb to Host NBC’s 100th Year of Rose Parade Coverage",
       "link": "https://www.mediajobsreport.com/articles/al-roker-and-hoda-kotb-to-host-nbcs-100th-year-of-rose-parade-coverage",
       "type": "News",
@@ -47,30 +71,6 @@
       "category": "Podcasting",
       "pubDate": "Sun, 27 Dec 2026 20:30:49 -0500",
       "selected": true
-    },
-    {
-      "title": "Media Jobs Report Expands Digital Reach With Launch on Substack",
-      "link": "https://www.mediajobsreport.com/articles/media-jobs-report-expands-digital-reach-with-launch-on-substack",
-      "type": "News",
-      "category": "Announcements",
-      "pubDate": "Sun, 27 Dec 2026 09:46:44 -0500",
-      "selected": true
-    },
-    {
-      "title": "Merry Christmas from Media Jobs Report!",
-      "link": "https://www.mediajobsreport.com/articles/merry-christmas-from-media-jobs-report",
-      "type": "News",
-      "category": "Announcements",
-      "pubDate": "Thu, 24 Dec 2026 16:23:42 -0500",
-      "selected": false
-    },
-    {
-      "title": "Boise’s NewsTalk KBOI Collects More Than 23,000 Toys and $44,000 for Toys for Tots",
-      "link": "https://www.mediajobsreport.com/articles/boises-newstalk-kboi-collects-more-than-23-000-toys-and-44-000-for-toys-for-tots",
-      "type": "News",
-      "category": "Community Service",
-      "pubDate": "Wed, 23 Dec 2026 14:28:14 -0500",
-      "selected": false
     },
     {
       "title": "What's on Your Badass Soundtrack?",
