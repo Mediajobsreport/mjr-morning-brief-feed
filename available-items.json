@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sun, 27 Dec 2026 21:06:51 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Stingray and Loblaw Advance Expand In-Store Advertising Partnership",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Sun, 27 Dec 2026 21:00:20 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Univision to Ring in 2027 With Four Live New Year’s Eve Celebrations",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sun, 27 Dec 2026 20:57:35 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Hubbard Radio South Florida Hosts Mosaic Center Students for Station Tour",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Sun, 27 Dec 2026 20:46:58 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "CBS to Honor Clint Eastwood With ‘Entertainment Tonight’ Primetime Special",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sun, 27 Dec 2026 20:42:06 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Pushkin Industries Names Reena Mehta Chief Executive Officer",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Sun, 27 Dec 2026 20:30:49 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Media Jobs Report Expands Digital Reach With Launch on Substack",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Announcements",
       "pubDate": "Sun, 27 Dec 2026 09:46:44 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Merry Christmas from Media Jobs Report!",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Announcements",
       "pubDate": "Thu, 24 Dec 2026 16:23:42 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Boise’s NewsTalk KBOI Collects More Than 23,000 Toys and $44,000 for Toys for Tots",

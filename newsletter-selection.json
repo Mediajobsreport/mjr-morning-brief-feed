@@ -1,12 +1,42 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/merry-christmas-from-media-jobs-report"
+    "https://www.mediajobsreport.com/articles/media-jobs-report-expands-digital-reach-with-launch-on-substack",
+    "https://www.mediajobsreport.com/articles/cbs-to-honor-clint-eastwood-with-entertainment-tonight-primetime-special",
+    "https://www.mediajobsreport.com/articles/stingray-and-loblaw-advance-expand-in-store-advertising-partnership",
+    "https://www.mediajobsreport.com/articles/univision-to-ring-in-2027-with-four-live-new-years-eve-celebrations",
+    "https://www.mediajobsreport.com/articles/pushkin-industries-names-reena-mehta-chief-executive-officer",
+    "https://www.mediajobsreport.com/articles/hubbard-radio-south-florida-hosts-mosaic-center-students-for-station-tour",
+    "https://www.mediajobsreport.com/articles/al-roker-and-hoda-kotb-to-host-nbcs-100th-year-of-rose-parade-coverage"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/merry-christmas-from-media-jobs-report"
+      "link": "https://www.mediajobsreport.com/articles/media-jobs-report-expands-digital-reach-with-launch-on-substack"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/cbs-to-honor-clint-eastwood-with-entertainment-tonight-primetime-special"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/stingray-and-loblaw-advance-expand-in-store-advertising-partnership"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/univision-to-ring-in-2027-with-four-live-new-years-eve-celebrations"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/pushkin-industries-names-reena-mehta-chief-executive-officer"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/hubbard-radio-south-florida-hosts-mosaic-center-students-for-station-tour"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/al-roker-and-hoda-kotb-to-host-nbcs-100th-year-of-rose-parade-coverage"
     }
   ]
 }
