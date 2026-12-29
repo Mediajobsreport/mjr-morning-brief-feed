@@ -1,42 +1,32 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/media-jobs-report-expands-digital-reach-with-launch-on-substack",
-    "https://www.mediajobsreport.com/articles/cbs-to-honor-clint-eastwood-with-entertainment-tonight-primetime-special",
-    "https://www.mediajobsreport.com/articles/stingray-and-loblaw-advance-expand-in-store-advertising-partnership",
-    "https://www.mediajobsreport.com/articles/univision-to-ring-in-2027-with-four-live-new-years-eve-celebrations",
-    "https://www.mediajobsreport.com/articles/pushkin-industries-names-reena-mehta-chief-executive-officer",
-    "https://www.mediajobsreport.com/articles/hubbard-radio-south-florida-hosts-mosaic-center-students-for-station-tour",
-    "https://www.mediajobsreport.com/articles/al-roker-and-hoda-kotb-to-host-nbcs-100th-year-of-rose-parade-coverage"
+    "https://www.mediajobsreport.com/articles/media-jobs-report-releases-updated-broadcast-calendars-for-2027-and-2028",
+    "https://www.mediajobsreport.com/articles/veteran-wbls-news-director-ann-tripp-retires-after-nearly-50-years-in-radio",
+    "https://www.mediajobsreport.com/articles/fcc-releases-final-upper-c-band-transition-costs",
+    "https://www.mediajobsreport.com/articles/cbs-and-siriusxm-partner-for-nashvilles-big-new-years-eve-celebration",
+    "https://www.mediajobsreport.com/articles/womt-radio-concludes-yearlong-celebration-of-100-years-on-the-air"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/media-jobs-report-expands-digital-reach-with-launch-on-substack"
+      "link": "https://www.mediajobsreport.com/articles/media-jobs-report-releases-updated-broadcast-calendars-for-2027-and-2028"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/cbs-to-honor-clint-eastwood-with-entertainment-tonight-primetime-special"
+      "link": "https://www.mediajobsreport.com/articles/veteran-wbls-news-director-ann-tripp-retires-after-nearly-50-years-in-radio"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/stingray-and-loblaw-advance-expand-in-store-advertising-partnership"
+      "link": "https://www.mediajobsreport.com/articles/fcc-releases-final-upper-c-band-transition-costs"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/univision-to-ring-in-2027-with-four-live-new-years-eve-celebrations"
+      "link": "https://www.mediajobsreport.com/articles/cbs-and-siriusxm-partner-for-nashvilles-big-new-years-eve-celebration"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/pushkin-industries-names-reena-mehta-chief-executive-officer"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/hubbard-radio-south-florida-hosts-mosaic-center-students-for-station-tour"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/al-roker-and-hoda-kotb-to-host-nbcs-100th-year-of-rose-parade-coverage"
+      "link": "https://www.mediajobsreport.com/articles/womt-radio-concludes-yearlong-celebration-of-100-years-on-the-air"
     }
   ]
 }

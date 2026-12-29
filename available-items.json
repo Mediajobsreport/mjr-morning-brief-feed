@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Sales",
       "pubDate": "Mon, 28 Dec 2026 19:21:39 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Veteran WBLS News Director Ann Tripp Retires After Nearly 50 Years in Radio",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Mon, 28 Dec 2026 19:11:06 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "FCC Releases Final Upper C-Band Transition Costs",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "",
       "pubDate": "Mon, 28 Dec 2026 12:15:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "WOMT Radio Concludes Yearlong Celebration of 100 Years on the Air",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Mon, 28 Dec 2026 11:34:38 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "CBS and SiriusXM Partner for Nashville’s Big New Year’s Eve Celebration",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Mon, 28 Dec 2026 11:26:57 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Al Roker and Hoda Kotb to Host NBC’s 100th Year of Rose Parade Coverage",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sun, 27 Dec 2026 21:06:51 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Stingray and Loblaw Advance Expand In-Store Advertising Partnership",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Digital",
       "pubDate": "Sun, 27 Dec 2026 21:00:20 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Univision to Ring in 2027 With Four Live New Year’s Eve Celebrations",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Sun, 27 Dec 2026 20:57:35 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Hubbard Radio South Florida Hosts Mosaic Center Students for Station Tour",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Sun, 27 Dec 2026 20:46:58 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "What's on Your Badass Soundtrack?",
