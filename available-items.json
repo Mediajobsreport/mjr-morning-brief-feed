@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "WCCO Announces Nine Additional On-Air Departures Heading Into 2027",
+      "link": "https://www.mediajobsreport.com/articles/wcco-announces-nine-additional-on-air-departures-heading-into-2027",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Tue, 29 Dec 2026 11:26:26 -0500",
+      "selected": false
+    },
+    {
+      "title": "Samie Solina Announces Departure From KARE 11 in Minneapolis",
+      "link": "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Tue, 29 Dec 2026 11:08:16 -0500",
+      "selected": false
+    },
+    {
       "title": "SSRS Research Finds January Is the Peak Month for Live Sports Viewing",
       "link": "https://www.mediajobsreport.com/articles/ssrs-research-finds-january-is-the-peak-month-for-live-sports-viewing",
       "type": "News",
@@ -54,22 +70,6 @@
       "type": "News",
       "category": "",
       "pubDate": "Mon, 28 Dec 2026 12:15:00 -0500",
-      "selected": true
-    },
-    {
-      "title": "WOMT Radio Concludes Yearlong Celebration of 100 Years on the Air",
-      "link": "https://www.mediajobsreport.com/articles/womt-radio-concludes-yearlong-celebration-of-100-years-on-the-air",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Mon, 28 Dec 2026 11:34:38 -0500",
-      "selected": true
-    },
-    {
-      "title": "CBS and SiriusXM Partner for Nashville’s Big New Year’s Eve Celebration",
-      "link": "https://www.mediajobsreport.com/articles/cbs-and-siriusxm-partner-for-nashvilles-big-new-years-eve-celebration",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Mon, 28 Dec 2026 11:26:57 -0500",
       "selected": true
     },
     {
