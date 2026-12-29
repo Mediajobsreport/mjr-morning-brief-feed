@@ -1,17 +1,26 @@
 {
   "selected": [
     "https://www.mediajobsreport.com/articles/wcco-announces-nine-additional-on-air-departures-heading-into-2027",
+    "https://www.mediajobsreport.com/articles/justin-franiak-named-host-of-westwood-ones-country-nights-live",
+    "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis",
     "https://www.mediajobsreport.com/articles/ssrs-research-finds-january-is-the-peak-month-for-live-sports-viewing",
     "https://www.mediajobsreport.com/articles/chris-michaels-returns-to-wfmd-as-program-director-and-morning-show-co-host",
     "https://www.mediajobsreport.com/articles/scripps-communications-executive-jim-weiss-to-retire-after-nearly-four-decades-in-television",
-    "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager",
-    "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis"
+    "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
       "link": "https://www.mediajobsreport.com/articles/wcco-announces-nine-additional-on-air-departures-heading-into-2027"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/justin-franiak-named-host-of-westwood-ones-country-nights-live"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis"
     },
     {
       "kind": "story",
@@ -28,10 +37,6 @@
     {
       "kind": "story",
       "link": "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager"
-    },
-    {
-      "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis"
     }
   ]
 }
