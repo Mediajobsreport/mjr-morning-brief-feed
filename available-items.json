@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Tue, 29 Dec 2026 11:26:26 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Samie Solina Announces Departure From KARE 11 in Minneapolis",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Tue, 29 Dec 2026 11:08:16 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "SSRS Research Finds January Is the Peak Month for Live Sports Viewing",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Tue, 29 Dec 2026 11:00:40 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Chris Michaels Returns to WFMD as Program Director and Morning Show Co-Host",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Tue, 29 Dec 2026 10:18:30 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Scripps Communications Executive Jim Weiss to Retire After Nearly Four Decades in Television",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Tue, 29 Dec 2026 10:03:34 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Colorado Broadcasters Association Names Juliane Swan Operations Manager",
@@ -46,7 +46,7 @@
       "type": "News",
       "category": "General Broadcast",
       "pubDate": "Tue, 29 Dec 2026 09:53:27 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Media Jobs Report Releases Updated Broadcast Calendars for 2027 and 2028",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "Sales",
       "pubDate": "Mon, 28 Dec 2026 19:21:39 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "Veteran WBLS News Director Ann Tripp Retires After Nearly 50 Years in Radio",
@@ -62,7 +62,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Mon, 28 Dec 2026 19:11:06 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "FCC Releases Final Upper C-Band Transition Costs",
@@ -70,7 +70,7 @@
       "type": "News",
       "category": "",
       "pubDate": "Mon, 28 Dec 2026 12:15:00 -0500",
-      "selected": true
+      "selected": false
     },
     {
       "title": "What's on Your Badass Soundtrack?",

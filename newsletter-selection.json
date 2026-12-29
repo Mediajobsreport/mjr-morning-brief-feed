@@ -1,32 +1,37 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/media-jobs-report-releases-updated-broadcast-calendars-for-2027-and-2028",
-    "https://www.mediajobsreport.com/articles/veteran-wbls-news-director-ann-tripp-retires-after-nearly-50-years-in-radio",
-    "https://www.mediajobsreport.com/articles/fcc-releases-final-upper-c-band-transition-costs",
-    "https://www.mediajobsreport.com/articles/cbs-and-siriusxm-partner-for-nashvilles-big-new-years-eve-celebration",
-    "https://www.mediajobsreport.com/articles/womt-radio-concludes-yearlong-celebration-of-100-years-on-the-air"
+    "https://www.mediajobsreport.com/articles/wcco-announces-nine-additional-on-air-departures-heading-into-2027",
+    "https://www.mediajobsreport.com/articles/ssrs-research-finds-january-is-the-peak-month-for-live-sports-viewing",
+    "https://www.mediajobsreport.com/articles/chris-michaels-returns-to-wfmd-as-program-director-and-morning-show-co-host",
+    "https://www.mediajobsreport.com/articles/scripps-communications-executive-jim-weiss-to-retire-after-nearly-four-decades-in-television",
+    "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager",
+    "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/media-jobs-report-releases-updated-broadcast-calendars-for-2027-and-2028"
+      "link": "https://www.mediajobsreport.com/articles/wcco-announces-nine-additional-on-air-departures-heading-into-2027"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/veteran-wbls-news-director-ann-tripp-retires-after-nearly-50-years-in-radio"
+      "link": "https://www.mediajobsreport.com/articles/ssrs-research-finds-january-is-the-peak-month-for-live-sports-viewing"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/fcc-releases-final-upper-c-band-transition-costs"
+      "link": "https://www.mediajobsreport.com/articles/chris-michaels-returns-to-wfmd-as-program-director-and-morning-show-co-host"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/cbs-and-siriusxm-partner-for-nashvilles-big-new-years-eve-celebration"
+      "link": "https://www.mediajobsreport.com/articles/scripps-communications-executive-jim-weiss-to-retire-after-nearly-four-decades-in-television"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/womt-radio-concludes-yearlong-celebration-of-100-years-on-the-air"
+      "link": "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager"
+    },
+    {
+      "kind": "story",
+      "link": "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis"
     }
   ]
 }
