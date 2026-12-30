@@ -1,42 +1,42 @@
 {
   "selected": [
-    "https://www.mediajobsreport.com/articles/wcco-announces-nine-additional-on-air-departures-heading-into-2027",
-    "https://www.mediajobsreport.com/articles/justin-franiak-named-host-of-westwood-ones-country-nights-live",
-    "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis",
-    "https://www.mediajobsreport.com/articles/ssrs-research-finds-january-is-the-peak-month-for-live-sports-viewing",
-    "https://www.mediajobsreport.com/articles/chris-michaels-returns-to-wfmd-as-program-director-and-morning-show-co-host",
-    "https://www.mediajobsreport.com/articles/scripps-communications-executive-jim-weiss-to-retire-after-nearly-four-decades-in-television",
-    "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager"
+    "https://www.mediajobsreport.com/articles/pew-research-fewer-than-one-third-of-americans-closely-follow-the-news",
+    "https://www.mediajobsreport.com/articles/acast-completes-105-million-acquisition-of-podcasting-pioneer-libsyn",
+    "https://www.mediajobsreport.com/articles/holland-broadcasting-returns-kwcl-fm-to-country-as-96-7-the-ridge",
+    "https://www.mediajobsreport.com/articles/camryn-burchett-exits-12newsnow-in-beaumont-after-four-years",
+    "https://www.mediajobsreport.com/articles/new-york-state-broadcasters-association-opens-applications-for-2027-rising-leaders-fellowship",
+    "https://www.mediajobsreport.com/articles/broadcast-electronics-expands-am-transmitter-line-with-new-10-kw-model",
+    "https://www.mediajobsreport.com/blog/before-you-set-your-2027-goals-give-yourself-some-credit"
   ],
   "custom": [],
   "order": [
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/wcco-announces-nine-additional-on-air-departures-heading-into-2027"
+      "link": "https://www.mediajobsreport.com/articles/pew-research-fewer-than-one-third-of-americans-closely-follow-the-news"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/justin-franiak-named-host-of-westwood-ones-country-nights-live"
+      "link": "https://www.mediajobsreport.com/articles/acast-completes-105-million-acquisition-of-podcasting-pioneer-libsyn"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/samie-solina-announces-departure-from-kare-11-in-minneapolis"
+      "link": "https://www.mediajobsreport.com/articles/holland-broadcasting-returns-kwcl-fm-to-country-as-96-7-the-ridge"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/ssrs-research-finds-january-is-the-peak-month-for-live-sports-viewing"
+      "link": "https://www.mediajobsreport.com/articles/camryn-burchett-exits-12newsnow-in-beaumont-after-four-years"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/chris-michaels-returns-to-wfmd-as-program-director-and-morning-show-co-host"
+      "link": "https://www.mediajobsreport.com/articles/new-york-state-broadcasters-association-opens-applications-for-2027-rising-leaders-fellowship"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/scripps-communications-executive-jim-weiss-to-retire-after-nearly-four-decades-in-television"
+      "link": "https://www.mediajobsreport.com/articles/broadcast-electronics-expands-am-transmitter-line-with-new-10-kw-model"
     },
     {
       "kind": "story",
-      "link": "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager"
+      "link": "https://www.mediajobsreport.com/blog/before-you-set-your-2027-goals-give-yourself-some-credit"
     }
   ]
 }
