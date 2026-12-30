@@ -1,11 +1,59 @@
 {
   "items": [
     {
-      "title": "Cogeco Inc. to Report First-Quarter 2027 Financial Results Jan. 13",
-      "link": "https://www.mediajobsreport.com/articles/cogeco-inc-to-report-first-quarter-2027-financial-results-jan-13",
+      "title": "Pew Research: Fewer Than One-Third of Americans Closely Follow the News",
+      "link": "https://www.mediajobsreport.com/articles/pew-research-fewer-than-one-third-of-americans-closely-follow-the-news",
       "type": "News",
-      "category": "Financial",
-      "pubDate": "Wed, 30 Dec 2026 01:24:23 -0500",
+      "category": "Research",
+      "pubDate": "Wed, 30 Dec 2026 14:29:48 -0500",
+      "selected": false
+    },
+    {
+      "title": "Camryn Burchett Exits 12NewsNow in Beaumont After Four Years",
+      "link": "https://www.mediajobsreport.com/articles/camryn-burchett-exits-12newsnow-in-beaumont-after-four-years",
+      "type": "News",
+      "category": "Television",
+      "pubDate": "Wed, 30 Dec 2026 14:15:07 -0500",
+      "selected": false
+    },
+    {
+      "title": "Holland Broadcasting Returns KWCL-FM to Country as 96.7 The Ridge",
+      "link": "https://www.mediajobsreport.com/articles/holland-broadcasting-returns-kwcl-fm-to-country-as-96-7-the-ridge",
+      "type": "News",
+      "category": "Radio",
+      "pubDate": "Wed, 30 Dec 2026 14:02:36 -0500",
+      "selected": false
+    },
+    {
+      "title": "Acast Completes $105 Million Acquisition of Podcasting Pioneer Libsyn",
+      "link": "https://www.mediajobsreport.com/articles/acast-completes-105-million-acquisition-of-podcasting-pioneer-libsyn",
+      "type": "News",
+      "category": "Podcasting",
+      "pubDate": "Wed, 30 Dec 2026 13:37:02 -0500",
+      "selected": false
+    },
+    {
+      "title": "Broadcast Electronics Expands AM Transmitter Line With New 10 kW Model",
+      "link": "https://www.mediajobsreport.com/articles/broadcast-electronics-expands-am-transmitter-line-with-new-10-kw-model",
+      "type": "News",
+      "category": "Technical",
+      "pubDate": "Wed, 30 Dec 2026 13:33:52 -0500",
+      "selected": false
+    },
+    {
+      "title": "Before You Set Your 2027 Goals, Give Yourself Some Credit",
+      "link": "https://www.mediajobsreport.com/blog/before-you-set-your-2027-goals-give-yourself-some-credit",
+      "type": "Blog",
+      "category": "Management",
+      "pubDate": "Wed, 30 Dec 2026 12:00:00 -0500",
+      "selected": false
+    },
+    {
+      "title": "New York State Broadcasters Association Opens Applications for 2027 Rising Leaders Fellowship",
+      "link": "https://www.mediajobsreport.com/articles/new-york-state-broadcasters-association-opens-applications-for-2027-rising-leaders-fellowship",
+      "type": "News",
+      "category": "General Broadcast",
+      "pubDate": "Wed, 30 Dec 2026 09:55:38 -0500",
       "selected": false
     },
     {
@@ -31,46 +79,6 @@
       "category": "Television",
       "pubDate": "Tue, 29 Dec 2026 11:08:16 -0500",
       "selected": true
-    },
-    {
-      "title": "SSRS Research Finds January Is the Peak Month for Live Sports Viewing",
-      "link": "https://www.mediajobsreport.com/articles/ssrs-research-finds-january-is-the-peak-month-for-live-sports-viewing",
-      "type": "News",
-      "category": "Research",
-      "pubDate": "Tue, 29 Dec 2026 11:00:40 -0500",
-      "selected": true
-    },
-    {
-      "title": "Chris Michaels Returns to WFMD as Program Director and Morning Show Co-Host",
-      "link": "https://www.mediajobsreport.com/articles/chris-michaels-returns-to-wfmd-as-program-director-and-morning-show-co-host",
-      "type": "News",
-      "category": "Radio",
-      "pubDate": "Tue, 29 Dec 2026 10:18:30 -0500",
-      "selected": true
-    },
-    {
-      "title": "Scripps Communications Executive Jim Weiss to Retire After Nearly Four Decades in Television",
-      "link": "https://www.mediajobsreport.com/articles/scripps-communications-executive-jim-weiss-to-retire-after-nearly-four-decades-in-television",
-      "type": "News",
-      "category": "Television",
-      "pubDate": "Tue, 29 Dec 2026 10:03:34 -0500",
-      "selected": true
-    },
-    {
-      "title": "Colorado Broadcasters Association Names Juliane Swan Operations Manager",
-      "link": "https://www.mediajobsreport.com/articles/colorado-broadcasters-association-names-juliane-swan-operations-manager",
-      "type": "News",
-      "category": "General Broadcast",
-      "pubDate": "Tue, 29 Dec 2026 09:53:27 -0500",
-      "selected": true
-    },
-    {
-      "title": "Media Jobs Report Releases Updated Broadcast Calendars for 2027 and 2028",
-      "link": "https://www.mediajobsreport.com/articles/media-jobs-report-releases-updated-broadcast-calendars-for-2027-and-2028",
-      "type": "News",
-      "category": "Sales",
-      "pubDate": "Mon, 28 Dec 2026 19:21:39 -0500",
-      "selected": false
     },
     {
       "title": "What's on Your Badass Soundtrack?",
@@ -150,14 +158,6 @@
       "type": "Event",
       "category": "Students",
       "pubDate": "Thu, 03 Dec 2026 11:56:06 -0500",
-      "selected": false
-    },
-    {
-      "title": "On the Job or Out of One, You Still Get to Decide",
-      "link": "https://www.mediajobsreport.com/blog/on-the-job-or-out-of-one-you-still-get-to-decide",
-      "type": "Blog",
-      "category": "Management",
-      "pubDate": "Wed, 02 Dec 2026 12:00:00 -0500",
       "selected": false
     },
     {
