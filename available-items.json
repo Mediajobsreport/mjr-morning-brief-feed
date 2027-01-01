@@ -6,7 +6,7 @@
       "type": "News",
       "category": "Research",
       "pubDate": "Wed, 30 Dec 2026 14:29:48 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Camryn Burchett Exits 12NewsNow in Beaumont After Four Years",
@@ -14,7 +14,7 @@
       "type": "News",
       "category": "Television",
       "pubDate": "Wed, 30 Dec 2026 14:15:07 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Holland Broadcasting Returns KWCL-FM to Country as 96.7 The Ridge",
@@ -22,7 +22,7 @@
       "type": "News",
       "category": "Radio",
       "pubDate": "Wed, 30 Dec 2026 14:02:36 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Acast Completes $105 Million Acquisition of Podcasting Pioneer Libsyn",
@@ -30,7 +30,7 @@
       "type": "News",
       "category": "Podcasting",
       "pubDate": "Wed, 30 Dec 2026 13:37:02 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Broadcast Electronics Expands AM Transmitter Line With New 10 kW Model",
@@ -38,7 +38,7 @@
       "type": "News",
       "category": "Technical",
       "pubDate": "Wed, 30 Dec 2026 13:33:52 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Before You Set Your 2027 Goals, Give Yourself Some Credit",
@@ -46,7 +46,7 @@
       "type": "Blog",
       "category": "Management",
       "pubDate": "Wed, 30 Dec 2026 12:00:00 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "New York State Broadcasters Association Opens Applications for 2027 Rising Leaders Fellowship",
@@ -54,7 +54,7 @@
       "type": "News",
       "category": "General Broadcast",
       "pubDate": "Wed, 30 Dec 2026 09:55:38 -0500",
-      "selected": false
+      "selected": true
     },
     {
       "title": "Justin Franiak Named Host of Westwood One’s ‘Country Nights Live’",
